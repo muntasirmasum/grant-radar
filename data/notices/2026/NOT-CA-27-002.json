@@ -1,0 +1,21 @@
+{
+  "activity_codes": [],
+  "clinical_trials": null,
+  "doctype": "NOT",
+  "due_dates": [],
+  "expiration_date": null,
+  "issuing_orgs": [
+    "National Cancer Institute"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": true,
+  "notice_id": "NOT-CA-27-002",
+  "open_date": null,
+  "parent_ic": "NIH",
+  "primary_ic": "NCI",
+  "release_date": "2026-11-23",
+  "source": "nih",
+  "title": "Notice to Rescind NOT-CA-21-096, \"Notice of Information: Guidance Regarding Minimum Level of Effort for NCI-Funded Awards\"",
+  "updated_at": "2026-11-30T03:58:12Z",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-002.html"
+}

@@ -1,0 +1,25 @@
+{
+  "activity_codes": [],
+  "clinical_trials": null,
+  "doctype": "NOT",
+  "due_dates": [],
+  "expiration_date": null,
+  "issuing_orgs": [
+    "ODSS"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": true,
+  "notice_id": "NOT-OD-27-012",
+  "open_date": null,
+  "parent_ic": "NIH",
+  "primary_ic": "ODSS",
+  "release_date": "2026-11-23",
+  "source": "nih",
+  "title": "Notice of Office of Data Science Strategy (ODSS) Participation in PA-25-080 \"NIH Support for Conferences and Scientific Meetings (Parent R13 Clinical Trial Not Allowed)\"",
+  "topics": [
+    "clinical_trials",
+    "data_science_ai"
+  ],
+  "updated_at": "2026-11-30T03:58:12Z",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-012.html"
+}

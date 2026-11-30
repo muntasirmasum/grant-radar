@@ -1,262 +1,332 @@
 {
- "generated_at": "2026-11-23T03:32:09Z",
+ "generated_at": "2026-11-30T03:58:12Z",
  "items": [
   {
-   "notice_id": "RFA-AI-28-001",
+   "notice_id": "NOT-CA-27-002",
    "source": "nih",
-   "doctype": "RFA",
-   "title": "HIV/AIDS Clinical Trials Network Leadership and Operations Centers (UM1 Clinical Trial Required)",
-   "release_date": "2026-11-20",
-   "open_date": "2027-02-09",
-   "expiration_date": "2027-03-10",
+   "doctype": "NOT",
+   "title": "Notice to Rescind NOT-CA-21-096, \"Notice of Information: Guidance Regarding Minimum Level of Effort for NCI-Funded Awards\"",
+   "release_date": "2026-11-23",
+   "open_date": null,
+   "expiration_date": null,
    "due_dates": [],
    "next_due_date": null,
+   "activity_codes": [],
+   "primary_ic": "NCI",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Cancer Institute"
+   ],
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-002.html",
+   "nih_file_listed": true,
+   "clinical_trials": null,
+   "updated_at": "2026-11-30T03:58:12Z",
+   "synopsis_truncated": null
+  },
+  {
+   "notice_id": "NOT-OD-27-012",
+   "source": "nih",
+   "doctype": "NOT",
+   "title": "Notice of Office of Data Science Strategy (ODSS) Participation in PA-25-080 \"NIH Support for Conferences and Scientific Meetings (Parent R13 Clinical Trial Not Allowed)\"",
+   "release_date": "2026-11-23",
+   "open_date": null,
+   "expiration_date": null,
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [],
+   "primary_ic": "ODSS",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "ODSS"
+   ],
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-012.html",
+   "nih_file_listed": true,
+   "clinical_trials": null,
+   "updated_at": "2026-11-30T03:58:12Z",
+   "topics": [
+    "clinical_trials",
+    "data_science_ai"
+   ],
+   "synopsis_truncated": null
+  },
+  {
+   "notice_id": "NOT-OD-27-017",
+   "source": "nih",
+   "doctype": "NOT",
+   "title": "Notice of Change: Updates to SBIR and STTR Foreign Risk Notification and Mitigation Process",
+   "release_date": "2026-11-23",
+   "open_date": null,
+   "expiration_date": null,
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [],
+   "primary_ic": "OD",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "Office of the Director"
+   ],
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-017.html",
+   "nih_file_listed": true,
+   "clinical_trials": null,
+   "updated_at": "2026-11-30T03:58:12Z",
+   "synopsis_truncated": null
+  },
+  {
    "activity_codes": [
     "UM1"
    ],
-   "primary_ic": "NIAID",
-   "parent_ic": "NIH",
+   "clinical_trials": "Required",
+   "close_date": "2027-03-09",
+   "doctype": "RFA",
+   "due_dates": [],
+   "expiration_date": "2027-03-10",
+   "grants_gov_id": 361815,
    "issuing_orgs": [
     "National Institute of Allergy and Infectious Diseases"
    ],
-   "url": "https://www.grants.gov/search-results-detail/361815",
+   "next_due_date": null,
    "nih_file_listed": false,
-   "clinical_trials": "Required",
-   "updated_at": "2026-11-23T03:32:09Z",
-   "grants_gov_id": 361815,
-   "close_date": "2027-03-09",
+   "notice_id": "RFA-AI-28-001",
+   "open_date": "2027-02-09",
+   "parent_ic": "NIH",
+   "primary_ic": "NIAID",
+   "release_date": "2026-11-20",
+   "source": "nih",
+   "title": "HIV/AIDS Clinical Trials Network Leadership and Operations Centers (UM1 Clinical Trial Required)",
    "topics": [
     "behavioral_intervention",
     "clinical_trials",
     "infectious_disease"
    ],
+   "updated_at": "2026-11-23T03:32:09Z",
+   "url": "https://www.grants.gov/search-results-detail/361815",
    "synopsis_truncated": "The purpose of this notice of funding opportunity (NOFO) is to support HIV/AIDS Clinical Trials Network Leadership and Operations Centers (LOCs). Each LOC will oversee research prioritization, planning, and conduct of studies in a HIV/AIDS Clinical Trials Network to advance research in the prevention and treatment of HIV and HIV-associated diseases."
   },
   {
-   "notice_id": "RFA-AI-28-002",
-   "source": "nih",
-   "doctype": "RFA",
-   "title": "HIV/AIDS Clinical Trials Network Laboratory Centers (UM1 Clinical Trial Required)",
-   "release_date": "2026-11-20",
-   "open_date": "2027-02-09",
-   "expiration_date": "2027-03-10",
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [
     "UM1"
    ],
-   "primary_ic": "NIAID",
-   "parent_ic": "NIH",
+   "clinical_trials": "Required",
+   "close_date": "2027-03-09",
+   "doctype": "RFA",
+   "due_dates": [],
+   "expiration_date": "2027-03-10",
+   "grants_gov_id": 361820,
    "issuing_orgs": [
     "National Institute of Allergy and Infectious Diseases"
    ],
-   "url": "https://www.grants.gov/search-results-detail/361820",
+   "next_due_date": null,
    "nih_file_listed": false,
-   "clinical_trials": "Required",
-   "updated_at": "2026-11-23T03:32:09Z",
-   "grants_gov_id": 361820,
-   "close_date": "2027-03-09",
+   "notice_id": "RFA-AI-28-002",
+   "open_date": "2027-02-09",
+   "parent_ic": "NIH",
+   "primary_ic": "NIAID",
+   "release_date": "2026-11-20",
+   "source": "nih",
+   "title": "HIV/AIDS Clinical Trials Network Laboratory Centers (UM1 Clinical Trial Required)",
    "topics": [
     "clinical_trials",
     "infectious_disease"
    ],
+   "updated_at": "2026-11-23T03:32:09Z",
+   "url": "https://www.grants.gov/search-results-detail/361820",
    "synopsis_truncated": "The purpose of the notice of funding opportunity (NOFO) is to support HIV/AIDS Clinical Trials Network Laboratory Centers (LCs). The LCs will provide a framework for laboratory leadership, structure and activities that contribute to the HIV/AIDS Clinical Trials Networks research agendas and execute the laboratory component of Network trials, in compliance with applicable regulatory standards."
   },
   {
-   "notice_id": "RFA-AI-28-003",
-   "source": "nih",
-   "doctype": "RFA",
-   "title": "HIV/AIDS Clinical Trials Network Statistical and Data Management Centers (UM1 Clinical Trial Required)",
-   "release_date": "2026-11-20",
-   "open_date": "2027-02-09",
-   "expiration_date": "2027-03-10",
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [
     "UM1"
    ],
-   "primary_ic": "NIAID",
-   "parent_ic": "NIH",
+   "clinical_trials": "Required",
+   "close_date": "2027-03-09",
+   "doctype": "RFA",
+   "due_dates": [],
+   "expiration_date": "2027-03-10",
+   "grants_gov_id": 361816,
    "issuing_orgs": [
     "National Institute of Allergy and Infectious Diseases"
    ],
-   "url": "https://www.grants.gov/search-results-detail/361816",
+   "next_due_date": null,
    "nih_file_listed": false,
-   "clinical_trials": "Required",
-   "updated_at": "2026-11-23T03:32:09Z",
-   "grants_gov_id": 361816,
-   "close_date": "2027-03-09",
+   "notice_id": "RFA-AI-28-003",
+   "open_date": "2027-02-09",
+   "parent_ic": "NIH",
+   "primary_ic": "NIAID",
+   "release_date": "2026-11-20",
+   "source": "nih",
+   "title": "HIV/AIDS Clinical Trials Network Statistical and Data Management Centers (UM1 Clinical Trial Required)",
    "topics": [
     "clinical_trials",
     "infectious_disease"
    ],
+   "updated_at": "2026-11-23T03:32:09Z",
+   "url": "https://www.grants.gov/search-results-detail/361816",
    "synopsis_truncated": "The purpose of this notice of funding opportunity (NOFO) is to support HIV/AIDS Clinical Trials Network Statistical and Data Management Centers (SDMCs). The SDMCs will be responsible for the statistical and data management leadership and coordination critical to the HIV/AIDS Clinical Trials Networks."
   },
   {
-   "notice_id": "RFA-AI-28-004",
-   "source": "nih",
-   "doctype": "RFA",
-   "title": "HIV/AIDS Clinical Trials Network Clinical Trials Units (UM1 Clinical Trial Required)",
-   "release_date": "2026-11-20",
-   "open_date": "2027-02-09",
-   "expiration_date": "2027-03-10",
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [
     "UM1"
    ],
-   "primary_ic": "NIAID",
-   "parent_ic": "NIH",
+   "clinical_trials": "Required",
+   "close_date": "2027-03-09",
+   "doctype": "RFA",
+   "due_dates": [],
+   "expiration_date": "2027-03-10",
+   "grants_gov_id": 361821,
    "issuing_orgs": [
     "National Institute of Allergy and Infectious Diseases"
    ],
-   "url": "https://www.grants.gov/search-results-detail/361821",
+   "next_due_date": null,
    "nih_file_listed": false,
-   "clinical_trials": "Required",
-   "updated_at": "2026-11-23T03:32:09Z",
-   "grants_gov_id": 361821,
-   "close_date": "2027-03-09",
+   "notice_id": "RFA-AI-28-004",
+   "open_date": "2027-02-09",
+   "parent_ic": "NIH",
+   "primary_ic": "NIAID",
+   "release_date": "2026-11-20",
+   "source": "nih",
+   "title": "HIV/AIDS Clinical Trials Network Clinical Trials Units (UM1 Clinical Trial Required)",
    "topics": [
     "behavioral_intervention",
     "clinical_trials",
     "infectious_disease",
     "infrastructure"
    ],
+   "updated_at": "2026-11-23T03:32:09Z",
+   "url": "https://www.grants.gov/search-results-detail/361821",
    "synopsis_truncated": "The purpose of this notice of funding opportunity (NOFO) is to support HIV/AIDS Clinical Trials Network Clinical Trials Units (CTUs). CTUs will provide the infrastructure, as well as the scientific and administrative expertise to conduct clinical studies developed by NIH HIV/AIDS Clinical Trials Networks to advance research in the prevention and treatment of HIV and HIV-associated diseases. CTUs…"
   },
   {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute of Mental Health"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
    "notice_id": "NOT-MH-27-050",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIMH",
+   "release_date": "2026-11-17",
    "source": "nih",
-   "doctype": "NOT",
    "title": "Notice to rescind NOT-MH-20-010, \"Notice of Data Sharing Policy for Autism Data\"",
-   "release_date": "2026-11-17",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NIMH",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of Mental Health"
-   ],
+   "updated_at": "2026-11-23T03:32:09Z",
    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-050.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-11-23T03:32:09Z",
    "synopsis_truncated": null
   },
   {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute of Mental Health"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
    "notice_id": "NOT-MH-27-055",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice to rescind NOT-MH-15-012, \"Data Sharing Expectations for Clinical Research Funded by NIMH\"",
-   "release_date": "2026-11-17",
    "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NIMH",
    "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of Mental Health"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-055.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
+   "primary_ic": "NIMH",
+   "release_date": "2026-11-17",
+   "source": "nih",
+   "title": "Notice to rescind NOT-MH-15-012, \"Data Sharing Expectations for Clinical Research Funded by NIMH\"",
    "updated_at": "2026-11-23T03:32:09Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-055.html",
    "synopsis_truncated": null
   },
   {
-   "notice_id": "NOT-MH-27-070",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice to rescind NOT-MH-14-015, \"Data Sharing Expectations for NIMH-funded Clinical Trials\"",
-   "release_date": "2026-11-17",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [],
-   "primary_ic": "NIMH",
-   "parent_ic": "NIH",
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
    "issuing_orgs": [
     "National Institute of Mental Health"
    ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-070.html",
+   "next_due_date": null,
    "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-11-23T03:32:09Z",
+   "notice_id": "NOT-MH-27-070",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIMH",
+   "release_date": "2026-11-17",
+   "source": "nih",
+   "title": "Notice to rescind NOT-MH-14-015, \"Data Sharing Expectations for NIMH-funded Clinical Trials\"",
    "topics": [
     "clinical_trials"
    ],
+   "updated_at": "2026-11-23T03:32:09Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-070.html",
    "synopsis_truncated": null
   },
   {
-   "notice_id": "NOT-MH-27-075",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice to rescind NOT-MH-09-005, \"Sharing Data via the National Database for Autism Research\"",
-   "release_date": "2026-11-17",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [],
-   "primary_ic": "NIMH",
-   "parent_ic": "NIH",
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
    "issuing_orgs": [
     "National Institute of Mental Health"
    ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-075.html",
+   "next_due_date": null,
    "nih_file_listed": true,
-   "clinical_trials": null,
+   "notice_id": "NOT-MH-27-075",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIMH",
+   "release_date": "2026-11-17",
+   "source": "nih",
+   "title": "Notice to rescind NOT-MH-09-005, \"Sharing Data via the National Database for Autism Research\"",
    "updated_at": "2026-11-23T03:32:09Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-075.html",
    "synopsis_truncated": null
   },
   {
-   "notice_id": "NOT-GM-27-004",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Informational Webinar on the Tribal Institutional Review Board Establishment and Enhancement (TIRBEE) Program",
-   "release_date": "2026-11-16",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [],
-   "primary_ic": "NIGMS",
-   "parent_ic": "NIH",
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
    "issuing_orgs": [
     "National Institute of General Medical Sciences"
    ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-004.html",
+   "next_due_date": null,
    "nih_file_listed": true,
-   "clinical_trials": null,
+   "notice_id": "NOT-GM-27-004",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIGMS",
+   "release_date": "2026-11-16",
+   "source": "nih",
+   "title": "Notice of Informational Webinar on the Tribal Institutional Review Board Establishment and Enhancement (TIRBEE) Program",
    "updated_at": "2026-11-23T03:32:09Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-004.html",
    "synopsis_truncated": null
   },
   {
-   "notice_id": "NOT-OD-27-008",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Change: Extension of NIH Parent K Notice of Funding Opportunities",
-   "release_date": "2026-11-16",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [],
-   "primary_ic": "NIH",
-   "parent_ic": "NIH",
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
    "issuing_orgs": [
     "National Institutes of Health"
    ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-008.html",
+   "next_due_date": null,
    "nih_file_listed": true,
-   "clinical_trials": null,
+   "notice_id": "NOT-OD-27-008",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIH",
+   "release_date": "2026-11-16",
+   "source": "nih",
+   "title": "Notice of Change: Extension of NIH Parent K Notice of Funding Opportunities",
    "updated_at": "2026-11-23T03:32:09Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-008.html",
    "synopsis_truncated": null
   },
   {
@@ -12394,42 +12464,6 @@
   },
   {
    "activity_codes": [
-    "R15"
-   ],
-   "award_ceiling": "375000",
-   "clinical_trials": "Optional",
-   "close_date": "2026-11-23",
-   "doctype": "RFA",
-   "due_dates": [
-    {
-     "date": "2026-11-23",
-     "label": "Last application receipt"
-    }
-   ],
-   "expiration_date": "2026-11-24",
-   "grants_gov_id": 358090,
-   "issuing_orgs": [
-    "National Center for Complementary and Integrative Health"
-   ],
-   "next_due_date": "2026-11-23",
-   "nih_file_listed": true,
-   "notice_id": "RFA-AT-25-003",
-   "open_date": "2025-09-29",
-   "parent_ic": "NIH",
-   "primary_ic": "NCCIH",
-   "release_date": "2025-01-08",
-   "source": "nih",
-   "title": "HEAL Initiative: Pain Research Enhancement Program (PREP) (R15 Clinical Trial Optional)",
-   "topics": [
-    "aging",
-    "clinical_trials"
-   ],
-   "updated_at": "2026-08-01T05:09:13Z",
-   "url": "https://grants.nih.gov/grants/guide/rfa-files/RFA-AT-25-003.html",
-   "synopsis_truncated": "The purpose of this initiative is to: (1) support the efforts by R15-eligible Principal Investigators (PIs) to conduct rigorous basic and/or mechanistic pain research projects; (2) promote integrated, interdisciplinary research partnerships between R15-eligible PIs and additional investigators from U.S. domestic institutions, and (3) enhance the pain research environment at the R15-eligible…"
-  },
-  {
-   "activity_codes": [
     "444"
    ],
    "clinical_trials": "Optional",
@@ -17495,21 +17529,21 @@
    "expiration_date": "2027-09-08",
    "grants_gov_id": 356617,
    "issuing_orgs": [
-    "National Institutes of Health"
+    "ODS"
    ],
    "next_due_date": "2027-09-07",
    "nih_file_listed": true,
    "notice_id": "PA-25-080",
    "open_date": "2024-11-12",
    "parent_ic": "NIH",
-   "primary_ic": "NIH",
+   "primary_ic": "ODS",
    "release_date": "2024-10-01",
    "source": "nih",
    "title": "NIH Support for Conferences and Scientific Meetings (Parent R13 Clinical Trial Not Allowed)",
    "topics": [
     "clinical_trials"
    ],
-   "updated_at": "2026-08-01T05:09:13Z",
+   "updated_at": "2026-11-30T03:58:12Z",
    "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-080.html",
    "synopsis_truncated": "The purpose of the NIH Research Conference Grant (R13) is to support high quality conferences that are relevant to the public health and to the scientific mission of the participating Institutes and Centers."
   },
@@ -18225,8 +18259,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18329,8 +18363,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18363,8 +18397,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18397,8 +18431,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18432,8 +18466,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18467,8 +18501,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18501,8 +18535,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-11"
+     "date": "2027-11-11",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18536,8 +18570,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18572,8 +18606,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18609,8 +18643,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18645,8 +18679,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18682,8 +18716,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18788,8 +18822,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -18823,8 +18857,8 @@
    "doctype": "PA",
    "due_dates": [
     {
-     "label": "Last application receipt",
-     "date": "2027-11-12"
+     "date": "2027-11-12",
+     "label": "Last application receipt"
     }
    ],
    "expiration_date": "2027-11-13",
@@ -19094,40 +19128,6 @@
    "updated_at": "2026-08-01T05:09:13Z",
    "url": "https://grants.nih.gov/grants/guide/rfa-files/RFA-DA-25-060.html",
    "synopsis_truncated": "The purpose of this Funding Opportunity Announcement (FOA) is to support high priority research at the intersection of HIV and substance use. This FOA invites innovative research projects with the potential to open new areas of HIV/AIDS research and/or lead to new avenues for prevention, treatment and cure of HIV among people who use drugs (PWUD). Applications submitted under this FOA are…"
-  },
-  {
-   "activity_codes": [
-    "332"
-   ],
-   "clinical_trials": "Optional",
-   "close_date": "2026-11-24",
-   "doctype": "PA",
-   "due_dates": [
-    {
-     "date": "2026-01-27",
-     "label": "Last application receipt"
-    }
-   ],
-   "expiration_date": "2026-11-24",
-   "grants_gov_id": 351124,
-   "issuing_orgs": [
-    "National Institutes of Health"
-   ],
-   "next_due_date": "2026-01-27",
-   "nih_file_listed": true,
-   "notice_id": "PA-23-317",
-   "open_date": "2023-11-22",
-   "parent_ic": "NIH",
-   "primary_ic": "NIH",
-   "release_date": "2023-11-24",
-   "source": "nih",
-   "title": "Competing Revisions to Existing NIH Single Project Research Grants and Cooperative Agreements (Clinical Trial Optional)",
-   "topics": [
-    "clinical_trials"
-   ],
-   "updated_at": "2026-08-01T05:09:13Z",
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PA-23-317.html",
-   "synopsis_truncated": "The National Institutes of Health (NIH) hereby notifies NIH award recipients that funds may be available for revision applications to support the expansion of existing projects and/or programs within the awarding IC identified in the competitive revision Notice of Special Interest (NOSI). Applications for Revisions will be evaluated for scientific and technical merit by (an) appropriate…"
   },
   {
    "activity_codes": [
