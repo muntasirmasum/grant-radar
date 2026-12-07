@@ -1,0 +1,24 @@
+{
+  "activity_codes": [],
+  "clinical_trials": null,
+  "doctype": "NOT",
+  "due_dates": [],
+  "expiration_date": null,
+  "issuing_orgs": [
+    "National Human Genome Research Institute"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": true,
+  "notice_id": "NOT-HG-27-001",
+  "open_date": null,
+  "parent_ic": "NIH",
+  "primary_ic": "NHGRI",
+  "release_date": "2026-11-30",
+  "source": "nih",
+  "title": "Notice of NHGRI Participation in PAR-27-076 \"Lasker Clinical Research Scholar's Program (Si2/R00 Clinical Trial Optional)\"",
+  "topics": [
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-HG-27-001.html"
+}

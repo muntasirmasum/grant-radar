@@ -1,0 +1,32 @@
+{
+  "activity_codes": [
+    "R61",
+    "R33"
+  ],
+  "award_ceiling": "350000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2029-10-01",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2029-10-02",
+  "grants_gov_id": 361370,
+  "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-053",
+  "open_date": "2027-05-01",
+  "parent_ic": "NIH",
+  "primary_ic": "NINDS",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "This NOFO is to support applications to conduct pharmacodynamic, pharmacokinetic, and efficacy studies to demonstrate that proposed therapeutic agent(s) have sufficient biological activity to warrant further development as therapeutics for disorders supported by participating ICs or for non-opioid analgesic therapeutics with little or no addiction liability as a part of the NIH Helping to End Addiction Long Term (HEAL) Initiative. Therapeutic agents include small molecules or biologics. Efficacy testing can be done in validated in vivo models and/or validated New Approach Methodologies (NAMs) as appropriate.",
+  "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "substance_use"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/361370"
+}

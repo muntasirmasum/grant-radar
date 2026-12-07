@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "DP2"
+  ],
+  "award_ceiling": "300000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2030-01-25",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2030-01-26",
+  "grants_gov_id": 360646,
+  "issuing_orgs": [
+    "National Eye Institute"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-066",
+  "open_date": "2026-12-25",
+  "parent_ic": "NIH",
+  "primary_ic": "NEI",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "The Early-Stage Investigator Visionary Award supports postdoctoral and other candidates in non-independent equivalent positions with early-stage investigator status or newly independent Early Stage Investigators of exceptional creativity who propose novel, original and insightful research studies within the mission of the corresponding participating funding institute or center. Applications responding to this NOFO should be mission-driven and result in significant public health impact. Applications should rigorously test scientific paradigms, advance understanding of key concepts or challenges in biomedical research, and propose highly impactful research. Applications proposing unexpected convergence of disciplines, new scientific directions, or the use of novel methodologies are encouraged.",
+  "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/360646"
+}

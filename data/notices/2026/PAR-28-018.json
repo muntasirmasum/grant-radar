@@ -1,0 +1,32 @@
+{
+  "activity_codes": [
+    "U42"
+  ],
+  "award_ceiling": "300000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2028-01-25",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2028-01-26",
+  "grants_gov_id": 362278,
+  "issuing_orgs": [
+    "ORIP"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-018",
+  "open_date": "2026-12-25",
+  "parent_ic": "NIH",
+  "primary_ic": "ORIP",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) invites applications for continued support of the National Swine Resource and Research Center (NSRRC), a centralized national resource that creates, breeds, cryopreserves, and distributes genetically modified models for biomedical research. By providing consistent, high-quality, specific pathogen-free models, the NSRRC supports rigorous, reproducible research and reduces duplication and the costs of maintaining separate facilities and breeding programs. The Center provides genotyping, phenotyping, infectious disease monitoring, and research protocols, as well as information and training on model care, use, and suitability for studying human health and disease. The NSRRC also leads the development of alternative and complementary approaches, including new approach methodologies (NAMs), alongside in vivo models.",
+  "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "infectious_disease",
+    "training_and_career"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/362278"
+}

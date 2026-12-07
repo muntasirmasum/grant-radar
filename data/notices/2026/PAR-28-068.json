@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "UG1"
+  ],
+  "clinical_trials": "Optional",
+  "close_date": "2029-09-25",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2029-09-26",
+  "grants_gov_id": 361394,
+  "issuing_orgs": [
+    "National Eye Institute"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-068",
+  "open_date": "2026-12-25",
+  "parent_ic": "NIH",
+  "primary_ic": "NEI",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "The National Eye Institute (NEI) supports collaborative clinical vision research that addresses the burden, causes, diagnosis, prevention, treatment, and rehabilitation of eye and vision conditions across the lifespan. This funding opportunity supports complex, high-impact clinical research requiring substantial coordination, specialized resources, or enhanced NIH oversight. It provides a collaborative framework for the Chair's Grant, Coordinating Center, and Resource Center(s).",
+  "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
+  "topics": [
+    "behavioral_intervention",
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/361394"
+}

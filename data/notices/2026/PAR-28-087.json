@@ -1,0 +1,32 @@
+{
+  "activity_codes": [
+    "UG3",
+    "UH3"
+  ],
+  "clinical_trials": "Required",
+  "close_date": "2029-11-07",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2029-11-08",
+  "grants_gov_id": 361522,
+  "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-087",
+  "open_date": "2027-01-03",
+  "parent_ic": "NIH",
+  "primary_ic": "NINDS",
+  "release_date": "2026-12-04",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) supports clinical trials conducted within a Clinical Trial Research Network funded by a participating NIH Institute. Applicants are encouraged to consult with the appropriate NIH-funded Clinical Trial Research Network to determine the feasibility of conducting the proposed study within that Network prior to submitting an application under this NOFO. The Network's affiliated Coordinating Center(s) will work with successful applicants to implement the proposed trial and will provide statistical and data management support, while clinical sites will provide recruitment and retention support as well as on-site implementation of the clinical protocol. Applicants are not required to be members of the existing Network infrastructure to apply under this NOFO. This NOFO invites a range of study types, including early- and middle-phase exploratory trials, later-phase confirmatory Phase 3 trials, and comparative effectiveness trials.",
+  "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
+  "topics": [
+    "clinical_trials",
+    "implementation_science",
+    "infrastructure"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/361522"
+}

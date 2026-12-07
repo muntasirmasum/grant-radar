@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "R24"
+  ],
+  "award_ceiling": "750000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-05-25",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2027-05-26",
+  "grants_gov_id": 362575,
+  "issuing_orgs": [
+    "National Institute of General Medical Sciences"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-025",
+  "open_date": "2027-04-25",
+  "parent_ic": "NIH",
+  "primary_ic": "NIGMS",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "This funding opportunity announcement encourages applications for a Resource Center as part of the Support for Research Excellence (SuRE) program to develop and sustain research excellence at U.S. higher education institutions that receive limited NIH research support. The Resource Center will: (1) assist SuRE-eligible institutions to build research capacity, (2) conduct outreach and training to their professional staff and faculty, and (3) collect and report data relevant to the goals of the R16 SuRE programs.",
+  "title": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program (R24 - Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "training_and_career"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/362575"
+}

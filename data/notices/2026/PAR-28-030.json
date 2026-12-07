@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "R24"
+  ],
+  "award_ceiling": "175000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2029-05-25",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2029-05-26",
+  "grants_gov_id": 359827,
+  "issuing_orgs": [
+    "Eunice Kennedy Shriver National Institute of Child Health and Human Development"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-030",
+  "open_date": "2027-04-25",
+  "parent_ic": "NIH",
+  "primary_ic": "NICHD",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "NIH established a clinical genomics infrastructure to develop an openly accessible knowledge base that promotes data sharing and provides standardized infrastructure and tools for determining the clinical relevance of genetic variants through two initiatives: the Clinical Genomics Resource (ClinGen) and the Clinical Variant Database (ClinVar) of clinical variation. ClinGen defines the clinical relevance of genes and variants for use in precision medicine and research by standardizing clinical annotation and interpretation of variants and implementing evidence-based expert consensus assertions. ClinVar is a publicly and freely available database that aggregates information about genomic variation and its relationship to human health. The purpose of this Notice of Funding Opportunity (NOFO) is to establish Expert Panels that will select genes and genomic variants associated with diseases or conditions of high priority to participating NIH Institutes and Centers (ICs) and systematically determine their clinical significance for diagnosis and treatment of these diseases or conditions. The Genomic Curation Expert Panels funded through this NOFO are required to utilize the NHGRI ClinGen and the NCBI ClinVar procedures, interfaces, tools, and informatics infrastructure.",
+  "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "infrastructure"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/359827"
+}

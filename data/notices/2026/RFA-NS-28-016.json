@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "RM1"
+  ],
+  "award_ceiling": "1500000",
+  "clinical_trials": "Optional",
+  "close_date": "2027-01-26",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-01-27",
+  "grants_gov_id": 356204,
+  "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-NS-28-016",
+  "open_date": "2026-12-26",
+  "parent_ic": "NIH",
+  "primary_ic": "NINDS",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "The purpose of the NINDS Morris K. Udall Discovery Center Without Walls (DCWoW) initiative is to advance innovative discovery research in Parkinson's disease (PD) through interdisciplinary team science. The initiative brings together researchers to address a critical challenge through a single integrated project, with the immediate objective of understanding disease etiology and the broader goal of informing improved therapeutic strategies for PD.",
+  "title": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)",
+  "topics": [
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/356204"
+}

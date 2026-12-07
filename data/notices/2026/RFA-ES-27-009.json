@@ -1,0 +1,29 @@
+{
+  "activity_codes": [
+    "RP1"
+  ],
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-02-03",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-02-04",
+  "grants_gov_id": 363861,
+  "issuing_orgs": [
+    "National Institute of Environmental Health Sciences"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-ES-27-009",
+  "open_date": "2027-01-03",
+  "parent_ic": "NIH",
+  "primary_ic": "NIEHS",
+  "release_date": "2026-12-04",
+  "source": "nih",
+  "synopsis": "The purpose of this NOFO is to support mechanistic research to understand how exposure to metals, metal-containing compounds, and their mixtures alters biological processes relevant to human health. Of particular interest are studies that elucidate the absorption, distribution, transport, cellular trafficking, biological interactions, and mechanisms of action of metals, including mechanisms through which metals may alter immune homeostasis, cross the placental barrier, or gain access to and affect the central nervous system. Studies may employ experimental models, new approach methodologies, computational approaches, or leverage human biospecimens where these approaches are used to address defined mechanistic hypotheses. In an effort to streamline the application process and sustain momentum in this critical research area, this NOFO supports both exploratory/developmental and standard research projects through a grant award instrument.",
+  "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/363861"
+}

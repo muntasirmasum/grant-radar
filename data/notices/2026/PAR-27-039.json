@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "R43",
+    "R44"
+  ],
+  "clinical_trials": "Optional",
+  "close_date": "2029-09-05",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2029-09-06",
+  "grants_gov_id": 362576,
+  "issuing_orgs": [
+    "National Institutes of Health"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-27-039",
+  "open_date": "2026-12-05",
+  "parent_ic": "NIH",
+  "primary_ic": "NIH",
+  "release_date": "2026-12-02",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports entrepreneurial development of the PD/PI.",
+  "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
+  "topics": [
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/362576"
+}

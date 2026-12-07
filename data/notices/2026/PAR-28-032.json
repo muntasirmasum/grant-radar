@@ -1,0 +1,32 @@
+{
+  "activity_codes": [
+    "U24"
+  ],
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-01-25",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2027-01-26",
+  "grants_gov_id": 361606,
+  "issuing_orgs": [
+    "National Cancer Institute"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-032",
+  "open_date": "2026-12-25",
+  "parent_ic": "NIH",
+  "primary_ic": "NCI",
+  "release_date": "2026-12-02",
+  "source": "nih",
+  "synopsis": "The National Cancer Institute (NCI) is announcing its intent to issue a single source cooperative agreement award to Sloan Kettering Institute for Cancer Research to continue support for the Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium that will continue to focus on prevention, diagnosis, treatment, and mechanisms of treatment resistance in SCLC. Please see Section III. Eligibility for additional information. The CC will support the administrative coordination of the SCLC Consortium, create and support database(s) for -omics or other data pertinent to the Consortium, secure centralized tissue banking for specimens submitted by the members of the Consortium and a virtual biospecimen database that would include all tissue resources of the Consortium. The CC will also provide centralized biostatistics, bioinformatics and data analysis support, establish SCLC in vivo and in vitro model repositories and distribution units, support meeting and communications coordination among members of the Consortium, and form and maintain a Consortium website. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered for funding.",
+  "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
+  "topics": [
+    "behavioral_intervention",
+    "cancer",
+    "clinical_trials",
+    "methods_and_statistics"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/361606"
+}

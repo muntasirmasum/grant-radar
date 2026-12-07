@@ -1,0 +1,32 @@
+{
+  "activity_codes": [
+    "R34"
+  ],
+  "award_ceiling": "350000",
+  "clinical_trials": "Required",
+  "close_date": "2030-03-16",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2030-03-17",
+  "grants_gov_id": 362101,
+  "issuing_orgs": [
+    "National Center for Complementary and Integrative Health"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-011",
+  "open_date": "2027-01-16",
+  "parent_ic": "NIH",
+  "primary_ic": "NCCIH",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) invites applications for feasibility studies that will help researchers design and conduct future definitive clinical trials, such as efficacy, effectiveness, pragmatic, dissemination and implementation, or phase II and later trials. Feasibility trials are often necessary to design or plan the subsequent definitive clinical trial. Feasibility studies include mixed methods and feasibility clinical trials to assess the feasibility of recruitment, randomization, retention, intervention delivery, data collection, adherence, acceptability, and/or to develop or adapt intervention components or protocols. The proposed feasibility research is expected to enhance the rigor and reproducibility of the future trial methods. The subsequent definitive clinical trial is expected to have the potential to make a significant impact on public health.",
+  "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
+  "topics": [
+    "clinical_trials",
+    "implementation_science",
+    "methods_and_statistics"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/362101"
+}

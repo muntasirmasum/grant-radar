@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "UG3",
+    "UH3"
+  ],
+  "clinical_trials": "Required",
+  "close_date": "2029-11-09",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2029-11-10",
+  "grants_gov_id": 362108,
+  "issuing_orgs": [
+    "National Center for Complementary and Integrative Health"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-010",
+  "open_date": "2027-01-09",
+  "parent_ic": "NIH",
+  "primary_ic": "NCCIH",
+  "release_date": "2026-12-04",
+  "source": "nih",
+  "synopsis": "The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evidence-based interventions and/or implementation strategies across different populations, settings, and health outcomes. This NOFO supports large, well-designed pragmatic trials that test how effective interventions and implementation strategies are in real-world health care or public health settings. Pragmatic trials are often conducted in different types of health systems and organizations to examine how interventions can be adapted across systems and regions. Results are intended to help decision makers – such as patients, communities, clinicians, administrators, health care systems, and payers – make informed choices to improve individual and population health.",
+  "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+  "topics": [
+    "clinical_trials",
+    "implementation_science"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/362108"
+}

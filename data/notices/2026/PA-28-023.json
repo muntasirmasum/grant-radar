@@ -1,0 +1,29 @@
+{
+  "activity_codes": [
+    "R01"
+  ],
+  "clinical_trials": "Optional",
+  "close_date": "2030-03-05",
+  "doctype": "PA",
+  "due_dates": [],
+  "expiration_date": "2030-03-06",
+  "grants_gov_id": 360639,
+  "issuing_orgs": [
+    "Fogarty International Center"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PA-28-023",
+  "open_date": "2027-01-05",
+  "parent_ic": "NIH",
+  "primary_ic": "FIC",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) encourages the submission of collaborative research grant applications between investigators in the U.S. and Finland in areas of biomedical and behavioral research that are of mutual interest to the Research Council of Finland (RCF) and NIH under a bilateral partnership program. Proposed projects must be related to the programmatic interests of one or more of the participating NIH Institutes and Centers (ICs) based on their scientific missions and must also align with an area of interest identified by one of the RCF Finnish Research Flagships. Note while the Fogarty International Center (FIC) manages this program on behalf of NIH, FIC does not accept applications for this funding opportunity. The Research Project Grant (R01) mechanism supports discrete, specified, circumscribed projects based in scientific areas that represent the investigator's specific interests and competencies.",
+  "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
+  "topics": [
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/360639"
+}

@@ -1,0 +1,34 @@
+{
+  "activity_codes": [
+    "R61",
+    "R33"
+  ],
+  "award_ceiling": "350000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2029-10-01",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2029-10-02",
+  "grants_gov_id": 361369,
+  "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-054",
+  "open_date": "2027-05-01",
+  "parent_ic": "NIH",
+  "primary_ic": "NINDS",
+  "release_date": "2026-12-03",
+  "source": "nih",
+  "synopsis": "The National Institute of Neurological Disorders and Stroke, National Institute of Aging, the NIH Helping to End Addiction Long Term (HEAL) initiative, and other participating ICs support applications to develop in vitro, ex vivo or in vivo assays and conduct screening efforts. Assays utilizing New Approach Methodologies (NAMs) may be used when appropriate. This is with the goal of identifying and characterizing potential therapeutic agents for disorders or diseases supported by participating ICs or for non-opioid analgesic therapeutics with little or no addiction liability as a part of the NIH HEAL Initiative. Therapeutic agents include small molecules and biologics.",
+  "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
+  "topics": [
+    "aging",
+    "cardiovascular",
+    "clinical_trials",
+    "substance_use"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/361369"
+}

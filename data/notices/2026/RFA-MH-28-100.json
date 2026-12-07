@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "R24"
+  ],
+  "clinical_trials": "Optional",
+  "close_date": "2029-06-26",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2029-06-27",
+  "grants_gov_id": 361448,
+  "issuing_orgs": [
+    "National Institute of Mental Health"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-MH-28-100",
+  "open_date": "2027-05-24",
+  "parent_ic": "NIH",
+  "primary_ic": "NIMH",
+  "release_date": "2026-12-04",
+  "source": "nih",
+  "synopsis": "This notice of funding opportunity (NOFO) solicits applications to develop web-accessible data archives to capture, store, and curate data related to the Brain Research Through Advancing Innovative Neurotechnologies® (BRAIN) Initiative activities. The data archives teams will work with the research community to incorporate software tools that allow users to analyze and visualize the data and will use appropriate standards to describe the data.",
+  "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
+  "topics": [
+    "clinical_trials",
+    "infectious_disease"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://www.grants.gov/search-results-detail/361448"
+}

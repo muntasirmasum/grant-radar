@@ -1,0 +1,26 @@
+{
+  "activity_codes": [],
+  "clinical_trials": null,
+  "doctype": "NOT",
+  "due_dates": [],
+  "expiration_date": null,
+  "issuing_orgs": [
+    "National Library of Medicine"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": true,
+  "notice_id": "NOT-LM-27-002",
+  "open_date": null,
+  "parent_ic": "NIH",
+  "primary_ic": "NLM",
+  "release_date": "2026-11-30",
+  "source": "nih",
+  "title": "Notice of Informational Webinar for RFA-LM-28-001: NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and SI (T15 Independent Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "data_science_ai",
+    "training_and_career"
+  ],
+  "updated_at": "2026-12-07T04:01:30Z",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-LM-27-002.html"
+}
