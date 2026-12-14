@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "U24"
+  ],
+  "award_ceiling": "750000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-02-19",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-02-20",
+  "grants_gov_id": 361281,
+  "issuing_orgs": [
+    "National Library of Medicine"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-LM-28-004",
+  "open_date": "2027-01-19",
+  "parent_ic": "NIH",
+  "primary_ic": "NLM",
+  "release_date": "2026-12-11",
+  "source": "nih",
+  "synopsis": "The purpose of this funding opportunity is to solicit applications for the Network Training Center (NTC) of the Network of the National Library of Medicine (NNLM). The NTC will provide national leadership in training and professional development to advance the knowledge and skills of librarians, information specialists, researchers, and other members of the NNLM in effectively accessing, using, and promoting NLM and NIH resources. In coordination with the National Library of Medicine (NLM), the Network Coordinating Center (NCC), and the Regional Medical Libraries (RMLs), the NTC will design, deliver, and evaluate high-quality training programs that support the Network's strategic priorities, including strengthening the health information workforce, increasing awareness and engagement with NIH programs, and enhancing the capacity of NNLM members and partners to serve their communities. Through innovative, accessible, and responsive training initiatives, the NTC will help ensure that health professionals, researchers, and information specialists nationwide are equipped to meet evolving health information and data needs.",
+  "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "training_and_career"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/361281"
+}

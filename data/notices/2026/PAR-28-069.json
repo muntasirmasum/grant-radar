@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "R50"
+  ],
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2029-02-15",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2029-02-16",
+  "grants_gov_id": 362276,
+  "issuing_orgs": [
+    "National Cancer Institute"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-069",
+  "open_date": "2027-01-18",
+  "parent_ic": "NIH",
+  "primary_ic": "NCI",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "This notice of funding opportunity (NOFO) invites grant applications for the Research Specialist Award (R50), which provides salary support for outstanding, non-tenure track scientists working in research laboratories and core facilities who make essential contributions to cancer research. The Research Specialist Award is designed to encourage the development of stable research career opportunities for exceptional scientists who want to continue to pursue research within the context of an existing NCI-funded basic, translational, clinical, or population science cancer research program, but not serve as independent investigators. These highly trained, highly productive non-tenure track scientists are vital to sustaining the biomedical research enterprise. Working within laboratories, core facilities, and shared resources, they provide critical expertise, technical leadership, and continuity that strengthen the research infrastructure and enhance the productivity of cancer research programs. It is anticipated that only exceptional scientists who are committed to a research career within the context of an existing NCI-funded cancer research program, but do not want to serve as independent investigators, will be competitive for this award.",
+  "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
+  "topics": [
+    "cancer",
+    "clinical_trials",
+    "infrastructure"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/362276"
+}

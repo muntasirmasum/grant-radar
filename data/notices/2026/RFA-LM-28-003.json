@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "U24"
+  ],
+  "award_ceiling": "1500000",
+  "clinical_trials": "Optional",
+  "close_date": "2027-02-19",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-02-20",
+  "grants_gov_id": 361282,
+  "issuing_orgs": [
+    "National Library of Medicine"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-LM-28-003",
+  "open_date": "2027-01-19",
+  "parent_ic": "NIH",
+  "primary_ic": "NLM",
+  "release_date": "2026-12-11",
+  "source": "nih",
+  "synopsis": "The purpose of this funding opportunity is to solicit applications for the Network Coordinating Center (NCC) for the Network of the National Library of Medicine (NNLM). The NCC will provide national leadership, coordination, administration, communication, and evaluation for the NNLM, ensuring alignment with the strategic priorities of the National Library of Medicine (NLM) and the broader National Institutes of Health (NIH). As the central coordinating body, the NCC will design and implement transparent and efficient systems to oversee network operations; manage network-wide evaluation, and maintain internal and public-facing communication platforms. Working closely with the seven Regional Medical Libraries and the Network Training Center, the NCC will ensure that the goals of the NNLM are achieved through coordinated planning, oversight, and collaboration. In doing so, the NCC will promote alignment across network activities, strengthen engagement with NIH programs, and advance awareness and use of NLM resources.",
+  "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+  "topics": [
+    "clinical_trials",
+    "training_and_career"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/361282"
+}

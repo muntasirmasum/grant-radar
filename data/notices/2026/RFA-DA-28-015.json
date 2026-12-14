@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "U01"
+  ],
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-02-09",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-02-10",
+  "grants_gov_id": 362313,
+  "issuing_orgs": [
+    "National Institute on Drug Abuse"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-DA-28-015",
+  "open_date": "2027-01-09",
+  "parent_ic": "NIH",
+  "primary_ic": "NIDA",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "The NIH Blueprint (a consortium of NIH Institutes that support neuroscience research) seeks to advance its mission by supporting the development, optimization, validation, and application of germline and somatic transgenic and gene-editing approaches in experimental systems modeling key features of human brain anatomy, circuitry, cognition, behavior, and lifespan. Previously, Blueprint supported foundational development of marmoset gene-editing infrastructure to advance modeling capabilities of complex conditions such as autism spectrum disorders, schizophrenia and other behavioral/neurodevelopmental disorders in a tractable primate system. This funding opportunity reissue is expanding those fundamental developments by integrating New Approach Methodologies (NAMs) to advance our ability to bidirectionally examine disease mechanisms in organismal and human-derived systems for cross-species comparisons across development. Appropriate model systems should be proposed that clearly articulate and justify their utility in addressing aspects of neuroanatomy, circuit functions, cognition, behavior, and/or lifespan phenotyping related to disorders of the human brain.",
+  "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "infrastructure"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/362313"
+}

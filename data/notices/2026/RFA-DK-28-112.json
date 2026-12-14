@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "P30"
+  ],
+  "clinical_trials": "Optional",
+  "close_date": "2030-05-30",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2030-05-31",
+  "grants_gov_id": 363052,
+  "issuing_orgs": [
+    "National Institute of Diabetes and Digestive and Kidney Diseases"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-DK-28-112",
+  "open_date": "2027-05-01",
+  "parent_ic": "NIH",
+  "primary_ic": "NIDDK",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) invites applications for NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional). These Core Centers are part of an integrated program of biomedical and translational research supporting our cystic fibrosis, diabetes, nutrition, obesity, liver and digestive diseases research. They enhance multidisciplinary collaboration, rigor, reproducibility, replication and research cost efficiencies at institutions that already have a large established research base in one of the above focused areas within NIDDK's mission. They should also provide a rich mentoring environment for trainees and early-stage investigators. The P30 Centers accomplish their purpose by providing a Pilot and Feasibility Grant Program, a Scientific Catalyst Program, and importantly shared access to the services of Cores. Within a given P30 Center, the Scientific Catalyst Program, which works within the Administrative Core, supports activities that strengthen the Center's scientific community and advance its research mission. Activities may include research team building, investigator mentoring, seminars, workshops, visiting scientists, and scientific research series. The program is intended to foster multidisciplinary collaboration, attract new investigators, and engage investigators with expertise relevant to the Center's chronic disease research focus. The Core Services reflect the research needs of the Center and may include research consultation along with services involving cell or other models, planning, analysis, hands-on services, access to expensive specialized equipment, other technical resources or training shared by the Center members and operated or overseen by recognized experts.",
+  "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
+  "topics": [
+    "clinical_trials",
+    "training_and_career"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/363052"
+}

@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "U01"
+  ],
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2028-10-13",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2028-10-14",
+  "grants_gov_id": 361205,
+  "issuing_orgs": [
+    "National Institute on Drug Abuse"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-DA-28-014",
+  "open_date": "2027-01-09",
+  "parent_ic": "NIH",
+  "primary_ic": "NIDA",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "The NIH BRAIN Initiative's Brain Behavior Quantification and Synchronization (BBQS) Program is seeking applications proposing transdisciplinary whole-organism research that will lead to a more sophisticated understanding of how the brain functions to guide complex behavior in natural settings. The purpose of this funding opportunity is to support the development and validation of: (1) new approaches for synchronized, real-time collection of high-resolution behavioral, physiological (including brain activity), and environmental data from subjects behaving freely in naturalistic settings; and (2) new computational and theoretical models revealing how cognitive, physiological (including neural), and biomechanical processes interact as a system to produce behavior that is responsive to the organism's environment. This opportunity is intended to fund basic research involving human participants and/or non-human animals. Research including participants with psychiatric, neurological, or other diagnoses, or using disease-relevant animal models, will be supported when the goal is to understand fundamental behavioral processes across a range of biological contexts.",
+  "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "mental_health"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/361205"
+}

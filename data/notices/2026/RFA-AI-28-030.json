@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "U01"
+  ],
+  "award_ceiling": "500000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-03-08",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-03-09",
+  "grants_gov_id": 361831,
+  "issuing_orgs": [
+    "National Institute of Allergy and Infectious Diseases"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-AI-28-030",
+  "open_date": "2027-02-05",
+  "parent_ic": "NIH",
+  "primary_ic": "NIAID",
+  "release_date": "2026-12-08",
+  "source": "nih",
+  "synopsis": "The purpose of this notice of funding opportunity (NOFO) is to support development and/or refinement of new approach methodologies (NAMs) and/or mouse models of allogeneic organ or pancreatic islet transplantation through innovative and clinically translatable in vitro and in vivo systems that model local and systemic immune responses and accelerate translation of new therapies to clinical practice.",
+  "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/361831"
+}

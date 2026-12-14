@@ -1,0 +1,33 @@
+{
+  "activity_codes": [
+    "UG3",
+    "UH3"
+  ],
+  "award_ceiling": "550000",
+  "clinical_trials": "Required",
+  "close_date": "2028-09-28",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2028-09-29",
+  "grants_gov_id": 360385,
+  "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-NS-28-017",
+  "open_date": "2027-01-26",
+  "parent_ic": "NIH",
+  "primary_ic": "NINDS",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) solicits cooperative agreement applications for multi-site clinical trials testing the comparative effectiveness of existing medications, nonpharmacologic, and/or multimodal therapies for pain prevention or management. Trials must align with the NIH HEAL Initiative's mission and research interests and may evaluate preventive or treatment strategies for specific or co-occurring pain conditions. High-priority areas include research testing existing medications, devices, and repurposed therapeutics. This NOFO may NOT be used for trials proposing interventions to establish initial efficacy of drugs, devices, or biologics for approval by the Food and Drug Administration (FDA).",
+  "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+  "topics": [
+    "behavioral_intervention",
+    "clinical_trials",
+    "implementation_science"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/360385"
+}

@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "RM1"
+  ],
+  "award_ceiling": "1350000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-02-19",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-02-20",
+  "grants_gov_id": 361452,
+  "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-NS-28-015",
+  "open_date": "2027-01-19",
+  "parent_ic": "NIH",
+  "primary_ic": "NINDS",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "This notice of funding opportunity (NOFO) is intended to support collaborative research teams of three to six Principal Investigators (PIs) to elucidate neurodegenerative mechanisms of Alzheimer’s disease-related dementias (ADRD) and better understand their co-pathologies, mixed etiologies, and disease heterogeneity. Interdisciplinary teams are expected to integrate state-of-the-art technologies, complex disease models, New Approach Methodologies (NAMs), and human specimens to identify new therapeutic targets, biomarkers, or other factors influencing ADRD susceptibility, resilience, and pathology. Awardee teams will be organized into a “Center without Walls” consortium that transcends ADRD disease silos and facilitates rapid data sharing and cross-discipline communication.",
+  "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
+  "topics": [
+    "aging",
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/361452"
+}

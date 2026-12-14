@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "UG4"
+  ],
+  "award_ceiling": "600000",
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-02-19",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-02-20",
+  "grants_gov_id": 361284,
+  "issuing_orgs": [
+    "National Library of Medicine"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-LM-28-002",
+  "open_date": "2027-01-19",
+  "parent_ic": "NIH",
+  "primary_ic": "NLM",
+  "release_date": "2026-12-11",
+  "source": "nih",
+  "synopsis": "The purpose of this funding opportunity is to solicit applications for Regional Medical Libraries (RMLs) of the Network of the National Library of Medicine (NNLM). Under a cooperative agreement, each RML will serve as a regional hub to advance the mission of the National Library of Medicine (NLM) and the National Institutes of Health (NIH) by promoting access to and effective use of biomedical and health information and data. In coordination with NLM, the Network Coordinating Center (NCC), and the Network Training Center (NTC), RMLs will build and sustain active membership; develop strategic partnerships with libraries, researchers, health and community organizations; and implement outreach and training activities responsive to regional needs. RMLs will promote awareness and use of NLM and NIH resources and NIH-funded research, including opportunities for participation in clinical studies. RMLs will also support health information and data literacy, contribute to network-wide evaluation through common metrics, and collaborate on projects that advance NNLM priorities, strengthening regional engagement with NLM- and NIH-supported resources and research opportunities.",
+  "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "training_and_career"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/361284"
+}

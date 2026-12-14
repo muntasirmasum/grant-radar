@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "U24"
+  ],
+  "clinical_trials": "Optional",
+  "close_date": "2027-02-10",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-02-11",
+  "grants_gov_id": 358826,
+  "issuing_orgs": [
+    "National Institute on Alcohol Abuse and Alcoholism"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-AA-28-006",
+  "open_date": "2027-01-10",
+  "parent_ic": "NIH",
+  "primary_ic": "NIAAA",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "This NOFO is for the Research Resource Cores for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. The goal is to identify mechanisms and markers for prevention and intervention. Within each consortium, Research Resource Cores will provide centralized technologies, services, and expertise to research projects and coordinate with Administrative Resource Cores. They will integrate multimodal data, harmonize protocols, support analysis and secure data sharing, and strengthen data quality, reproducibility, and collaboration across projects.",
+  "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+  "topics": [
+    "behavioral_intervention",
+    "clinical_trials",
+    "substance_use"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/358826"
+}

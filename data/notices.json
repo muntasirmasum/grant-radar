@@ -1,482 +1,44 @@
 {
- "generated_at": "2026-12-07T04:01:30Z",
+ "generated_at": "2026-12-14T10:30:06Z",
  "items": [
   {
-   "notice_id": "NOT-CA-27-007",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Request for Information (RFI) to Advance Capabilities at the National Cancer Institute Center for Functional Precision Medicine",
-   "release_date": "2026-12-04",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NCI",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Cancer Institute"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-007.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
-   "topics": [
-    "cancer"
-   ],
-   "synopsis_truncated": null
-  },
-  {
-   "notice_id": "NOT-DC-27-011",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Early Expiration of PAR-25-020 \"Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)\"",
-   "release_date": "2026-12-04",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NIDCD",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute on Deafness and Other Communication Disorders"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-DC-27-011.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
-   "topics": [
-    "clinical_trials"
-   ],
-   "synopsis_truncated": null
-  },
-  {
-   "notice_id": "NOT-GM-27-002",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Request for Information (RFI): CryoEM and CryoET- Current Challenges and Future Needs",
-   "release_date": "2026-12-04",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NIGMS",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of General Medical Sciences"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-002.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
-   "synopsis_truncated": null
-  },
-  {
-   "notice_id": "NOT-GM-27-003",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Early Expiration of PAR-26-138 \"National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)\"",
-   "release_date": "2026-12-04",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NIGMS",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of General Medical Sciences"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-003.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
-   "topics": [
-    "clinical_trials"
-   ],
-   "synopsis_truncated": null
-  },
-  {
-   "notice_id": "NOT-GM-27-005",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Office Hour for Biomedical Undergraduate Research Training (BURT) Program Applicants",
-   "release_date": "2026-12-04",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NIGMS",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of General Medical Sciences"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-005.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
-   "topics": [
-    "training_and_career"
-   ],
-   "synopsis_truncated": null
-  },
-  {
-   "notice_id": "NOT-MD-27-002",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of NIMHD Participation in PA-25-168, \"Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)\"",
-   "release_date": "2026-12-04",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NIMHD",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute on Minority Health and Health Disparities"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MD-27-002.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
-   "topics": [
-    "training_and_career"
-   ],
-   "synopsis_truncated": null
-  },
-  {
-   "notice_id": "NOT-MH-27-005",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Participation of NIMH In PAR-25-059, \"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)\"",
-   "release_date": "2026-12-04",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NIMH",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of Mental Health"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-005.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
-   "topics": [
-    "clinical_trials"
-   ],
-   "synopsis_truncated": null
-  },
-  {
-   "notice_id": "NOT-MH-27-006",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Participation of NIMH In PAR-25-225,\"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical Trial Not Allowed)\"",
-   "release_date": "2026-12-04",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NIMH",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of Mental Health"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-006.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
-   "topics": [
-    "clinical_trials"
-   ],
-   "synopsis_truncated": null
-  },
-  {
-   "notice_id": "NOT-NS-27-004",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Early Expiration of RFA-NS-24-031 \"BRAIN Initiative: Preclinical Proof of Concept for Novel Recording and Modulation Technologies in the Human CNS (R18 - Clinical Trial Not Allowed)\"",
-   "release_date": "2026-12-04",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [],
-   "primary_ic": "NINDS",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of Neurological Disorders and Stroke"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-004.html",
-   "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
-   "topics": [
-    "clinical_trials"
-   ],
-   "synopsis_truncated": null
-  },
-  {
-   "notice_id": "PAR-28-010",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
-   "release_date": "2026-12-04",
-   "open_date": "2027-01-09",
-   "expiration_date": "2029-11-10",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "UG3",
-    "UH3"
-   ],
-   "primary_ic": "NCCIH",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Center for Complementary and Integrative Health"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/362108",
-   "nih_file_listed": false,
-   "clinical_trials": "Required",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 362108,
-   "close_date": "2029-11-09",
-   "topics": [
-    "clinical_trials",
-    "implementation_science"
-   ],
-   "synopsis_truncated": "The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evidence-based interventions and/or implementation strategies across different populations, settings, and health outcomes. This NOFO supports large, well-designed pragmatic trials that test how effective interventions and implementation strategies are in real-world…"
-  },
-  {
-   "notice_id": "PAR-28-087",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
-   "release_date": "2026-12-04",
-   "open_date": "2027-01-03",
-   "expiration_date": "2029-11-08",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "UG3",
-    "UH3"
-   ],
-   "primary_ic": "NINDS",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of Neurological Disorders and Stroke"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/361522",
-   "nih_file_listed": false,
-   "clinical_trials": "Required",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 361522,
-   "close_date": "2029-11-07",
-   "topics": [
-    "clinical_trials",
-    "implementation_science",
-    "infrastructure"
-   ],
-   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) supports clinical trials conducted within a Clinical Trial Research Network funded by a participating NIH Institute. Applicants are encouraged to consult with the appropriate NIH-funded Clinical Trial Research Network to determine the feasibility of conducting the proposed study within that Network prior to submitting an application under this NOFO. The…"
-  },
-  {
-   "notice_id": "RFA-ES-27-009",
+   "notice_id": "RFA-AI-28-007",
    "source": "nih",
    "doctype": "RFA",
-   "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
-   "release_date": "2026-12-04",
-   "open_date": "2027-01-03",
-   "expiration_date": "2027-02-04",
+   "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)",
+   "release_date": "2026-12-11",
+   "open_date": "2027-04-28",
+   "expiration_date": "2027-05-29",
    "due_dates": [],
    "next_due_date": null,
    "activity_codes": [
-    "RP1"
+    "UM1"
    ],
-   "primary_ic": "NIEHS",
+   "primary_ic": "NIAID",
    "parent_ic": "NIH",
    "issuing_orgs": [
-    "National Institute of Environmental Health Sciences"
+    "National Institute of Allergy and Infectious Diseases"
    ],
-   "url": "https://www.grants.gov/search-results-detail/363861",
-   "nih_file_listed": false,
-   "clinical_trials": "Not_Allowed",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 363861,
-   "close_date": "2027-02-03",
-   "topics": [
-    "clinical_trials"
-   ],
-   "synopsis_truncated": "The purpose of this NOFO is to support mechanistic research to understand how exposure to metals, metal-containing compounds, and their mixtures alters biological processes relevant to human health. Of particular interest are studies that elucidate the absorption, distribution, transport, cellular trafficking, biological interactions, and mechanisms of action of metals, including mechanisms…"
-  },
-  {
-   "notice_id": "RFA-MH-28-100",
-   "source": "nih",
-   "doctype": "RFA",
-   "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
-   "release_date": "2026-12-04",
-   "open_date": "2027-05-24",
-   "expiration_date": "2029-06-27",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "R24"
-   ],
-   "primary_ic": "NIMH",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of Mental Health"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/361448",
-   "nih_file_listed": false,
-   "clinical_trials": "Optional",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 361448,
-   "close_date": "2029-06-26",
-   "topics": [
-    "clinical_trials",
-    "infectious_disease"
-   ],
-   "synopsis_truncated": "This notice of funding opportunity (NOFO) solicits applications to develop web-accessible data archives to capture, store, and curate data related to the Brain Research Through Advancing Innovative Neurotechnologies® (BRAIN) Initiative activities. The data archives teams will work with the research community to incorporate software tools that allow users to analyze and visualize the data and will…"
-  },
-  {
-   "notice_id": "PA-28-023",
-   "source": "nih",
-   "doctype": "PA",
-   "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
-   "release_date": "2026-12-03",
-   "open_date": "2027-01-05",
-   "expiration_date": "2030-03-06",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "R01"
-   ],
-   "primary_ic": "FIC",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "Fogarty International Center"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/360639",
-   "nih_file_listed": false,
-   "clinical_trials": "Optional",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 360639,
-   "close_date": "2030-03-05",
-   "topics": [
-    "clinical_trials"
-   ],
-   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) encourages the submission of collaborative research grant applications between investigators in the U.S. and Finland in areas of biomedical and behavioral research that are of mutual interest to the Research Council of Finland (RCF) and NIH under a bilateral partnership program. Proposed projects must be related to the programmatic interests of one or…"
-  },
-  {
-   "notice_id": "PAR-28-011",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
-   "release_date": "2026-12-03",
-   "open_date": "2027-01-16",
-   "expiration_date": "2030-03-17",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "R34"
-   ],
-   "primary_ic": "NCCIH",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Center for Complementary and Integrative Health"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/362101",
+   "url": "https://www.grants.gov/search-results-detail/362950",
    "nih_file_listed": false,
    "clinical_trials": "Required",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 362101,
-   "award_ceiling": "350000",
-   "close_date": "2030-03-16",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 362950,
+   "close_date": "2027-05-28",
    "topics": [
-    "clinical_trials",
-    "implementation_science",
-    "methods_and_statistics"
+    "behavioral_intervention",
+    "clinical_trials"
    ],
-   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) invites applications for feasibility studies that will help researchers design and conduct future definitive clinical trials, such as efficacy, effectiveness, pragmatic, dissemination and implementation, or phase II and later trials. Feasibility trials are often necessary to design or plan the subsequent definitive clinical trial. Feasibility studies…"
+   "synopsis_truncated": "The purpose of this notice of funding opportunity (NOFO) is to support Centers as part of the Childhood Asthma in Urban Settings Clinical Research Network. This network designs and conducts multi-site clinical studies and trials aimed at developing effective interventions or asthma prevention strategies for children living in low-income urban settings who experience a disproportionately high…"
   },
   {
-   "notice_id": "PAR-28-018",
+   "notice_id": "RFA-HD-28-007",
    "source": "nih",
-   "doctype": "PAR",
-   "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
-   "release_date": "2026-12-03",
-   "open_date": "2026-12-25",
-   "expiration_date": "2028-01-26",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "U42"
-   ],
-   "primary_ic": "ORIP",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "ORIP"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/362278",
-   "nih_file_listed": false,
-   "clinical_trials": "Not_Allowed",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 362278,
-   "award_ceiling": "300000",
-   "close_date": "2028-01-25",
-   "topics": [
-    "clinical_trials",
-    "infectious_disease",
-    "training_and_career"
-   ],
-   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) invites applications for continued support of the National Swine Resource and Research Center (NSRRC), a centralized national resource that creates, breeds, cryopreserves, and distributes genetically modified models for biomedical research. By providing consistent, high-quality, specific pathogen-free models, the NSRRC supports rigorous, reproducible…"
-  },
-  {
-   "notice_id": "PAR-28-025",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program (R24 - Clinical Trial Not Allowed)",
-   "release_date": "2026-12-03",
-   "open_date": "2027-04-25",
-   "expiration_date": "2027-05-26",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "R24"
-   ],
-   "primary_ic": "NIGMS",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of General Medical Sciences"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/362575",
-   "nih_file_listed": false,
-   "clinical_trials": "Not_Allowed",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 362575,
-   "award_ceiling": "750000",
-   "close_date": "2027-05-25",
-   "topics": [
-    "clinical_trials",
-    "training_and_career"
-   ],
-   "synopsis_truncated": "This funding opportunity announcement encourages applications for a Resource Center as part of the Support for Research Excellence (SuRE) program to develop and sustain research excellence at U.S. higher education institutions that receive limited NIH research support. The Resource Center will: (1) assist SuRE-eligible institutions to build research capacity, (2) conduct outreach and training to…"
-  },
-  {
-   "notice_id": "PAR-28-030",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
-   "release_date": "2026-12-03",
-   "open_date": "2027-04-25",
-   "expiration_date": "2029-05-26",
+   "doctype": "RFA",
+   "title": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-11",
+   "open_date": "2027-05-01",
+   "expiration_date": "2027-06-02",
    "due_dates": [],
    "next_due_date": null,
    "activity_codes": [
@@ -487,183 +49,575 @@
    "issuing_orgs": [
     "Eunice Kennedy Shriver National Institute of Child Health and Human Development"
    ],
-   "url": "https://www.grants.gov/search-results-detail/359827",
+   "url": "https://www.grants.gov/search-results-detail/360582",
    "nih_file_listed": false,
    "clinical_trials": "Not_Allowed",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 359827,
-   "award_ceiling": "175000",
-   "close_date": "2029-05-25",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 360582,
+   "close_date": "2027-06-01",
+   "topics": [
+    "clinical_trials",
+    "implementation_science",
+    "infectious_disease",
+    "infrastructure"
+   ],
+   "synopsis_truncated": "The purpose of this Notice of Funding Opportunity (NOFO) is to support a repository for datasets produced through support from the Population Dynamics Branch (PDB) and, as resources allow, other NICHD extramural components. This repository will provide archiving, curation, and dissemination services that are not available through other repositories used by NICHD-funded researchers, such as the…"
+  },
+  {
+   "notice_id": "RFA-LM-28-002",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-11",
+   "open_date": "2027-01-19",
+   "expiration_date": "2027-02-20",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "UG4"
+   ],
+   "primary_ic": "NLM",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Library of Medicine"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/361284",
+   "nih_file_listed": false,
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 361284,
+   "award_ceiling": "600000",
+   "close_date": "2027-02-19",
+   "topics": [
+    "clinical_trials",
+    "training_and_career"
+   ],
+   "synopsis_truncated": "The purpose of this funding opportunity is to solicit applications for Regional Medical Libraries (RMLs) of the Network of the National Library of Medicine (NNLM). Under a cooperative agreement, each RML will serve as a regional hub to advance the mission of the National Library of Medicine (NLM) and the National Institutes of Health (NIH) by promoting access to and effective use of biomedical…"
+  },
+  {
+   "notice_id": "RFA-LM-28-003",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+   "release_date": "2026-12-11",
+   "open_date": "2027-01-19",
+   "expiration_date": "2027-02-20",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U24"
+   ],
+   "primary_ic": "NLM",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Library of Medicine"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/361282",
+   "nih_file_listed": false,
+   "clinical_trials": "Optional",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 361282,
+   "award_ceiling": "1500000",
+   "close_date": "2027-02-19",
+   "topics": [
+    "clinical_trials",
+    "training_and_career"
+   ],
+   "synopsis_truncated": "The purpose of this funding opportunity is to solicit applications for the Network Coordinating Center (NCC) for the Network of the National Library of Medicine (NNLM). The NCC will provide national leadership, coordination, administration, communication, and evaluation for the NNLM, ensuring alignment with the strategic priorities of the National Library of Medicine (NLM) and the broader…"
+  },
+  {
+   "notice_id": "RFA-LM-28-004",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-11",
+   "open_date": "2027-01-19",
+   "expiration_date": "2027-02-20",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U24"
+   ],
+   "primary_ic": "NLM",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Library of Medicine"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/361281",
+   "nih_file_listed": false,
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 361281,
+   "award_ceiling": "750000",
+   "close_date": "2027-02-19",
+   "topics": [
+    "clinical_trials",
+    "training_and_career"
+   ],
+   "synopsis_truncated": "The purpose of this funding opportunity is to solicit applications for the Network Training Center (NTC) of the Network of the National Library of Medicine (NNLM). The NTC will provide national leadership in training and professional development to advance the knowledge and skills of librarians, information specialists, researchers, and other members of the NNLM in effectively accessing, using…"
+  },
+  {
+   "notice_id": "RFA-MD-27-001",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
+   "release_date": "2026-12-11",
+   "open_date": "2026-12-29",
+   "expiration_date": "2027-01-30",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U19"
+   ],
+   "primary_ic": "NIMHD",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute on Minority Health and Health Disparities"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/363217",
+   "nih_file_listed": false,
+   "clinical_trials": "Optional",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 363217,
+   "close_date": "2027-01-29",
+   "topics": [
+    "behavioral_intervention",
+    "cancer",
+    "clinical_trials"
+   ],
+   "synopsis_truncated": "The purpose of this Notice of Funding Opportunity (NOFO) is to support research that addresses the prevention, diagnosis, and treatment of cancers among American Indians and Alaska Natives (AI/AN), particularly those living in rural communities. The research objectives target overall cancer incidence and mortality, with the goal of making findings applicable and impactful in improving cancer…"
+  },
+  {
+   "notice_id": "RFA-OD-27-007",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
+   "release_date": "2026-12-10",
+   "open_date": "2027-01-01",
+   "expiration_date": "2028-02-12",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "R01"
+   ],
+   "primary_ic": "NIH",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institutes of Health"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/360546",
+   "nih_file_listed": false,
+   "clinical_trials": "Optional",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 360546,
+   "close_date": "2028-02-11",
+   "topics": [
+    "behavioral_intervention",
+    "clinical_trials"
+   ],
+   "synopsis_truncated": "The Tobacco Regulatory Science Program, participating NIH Institutes and Centers (ICs), and the United States Food and Drug Administration (FDA) Center for Tobacco Products (CTP) are issuing a Notice of Funding Opportunity (NOFO) soliciting R01 applications for High-Priority Research Projects in Tobacco Regulatory Science (Clinical Trial Optional). The FDA and NIH share an interest in supporting…"
+  },
+  {
+   "notice_id": "RFA-AI-28-030",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-08",
+   "open_date": "2027-02-05",
+   "expiration_date": "2027-03-09",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U01"
+   ],
+   "primary_ic": "NIAID",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute of Allergy and Infectious Diseases"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/361831",
+   "nih_file_listed": false,
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 361831,
+   "award_ceiling": "500000",
+   "close_date": "2027-03-08",
+   "topics": [
+    "clinical_trials"
+   ],
+   "synopsis_truncated": "The purpose of this notice of funding opportunity (NOFO) is to support development and/or refinement of new approach methodologies (NAMs) and/or mouse models of allogeneic organ or pancreatic islet transplantation through innovative and clinically translatable in vitro and in vivo systems that model local and systemic immune responses and accelerate translation of new therapies to clinical…"
+  },
+  {
+   "notice_id": "NOT-AI-27-001",
+   "source": "nih",
+   "doctype": "NOT",
+   "title": "Notice of Early Expiration of PAR-27-082, \"NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)\"",
+   "release_date": "2026-12-07",
+   "open_date": null,
+   "expiration_date": null,
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [],
+   "primary_ic": "NIAID",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute of Allergy and Infectious Diseases"
+   ],
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-AI-27-001.html",
+   "nih_file_listed": true,
+   "clinical_trials": null,
+   "updated_at": "2026-12-14T10:30:06Z",
+   "topics": [
+    "clinical_trials"
+   ],
+   "synopsis_truncated": null
+  },
+  {
+   "notice_id": "PAR-28-069",
+   "source": "nih",
+   "doctype": "PAR",
+   "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-18",
+   "expiration_date": "2029-02-16",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "R50"
+   ],
+   "primary_ic": "NCI",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Cancer Institute"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/362276",
+   "nih_file_listed": false,
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 362276,
+   "close_date": "2029-02-15",
+   "topics": [
+    "cancer",
+    "clinical_trials",
+    "infrastructure"
+   ],
+   "synopsis_truncated": "This notice of funding opportunity (NOFO) invites grant applications for the Research Specialist Award (R50), which provides salary support for outstanding, non-tenure track scientists working in research laboratories and core facilities who make essential contributions to cancer research. The Research Specialist Award is designed to encourage the development of stable research career…"
+  },
+  {
+   "notice_id": "PAR-28-102",
+   "source": "nih",
+   "doctype": "PAR",
+   "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-11",
+   "expiration_date": "2029-10-16",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "RP1"
+   ],
+   "primary_ic": "NIAMS",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute of Arthritis and Musculoskeletal and Skin Diseases"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/359073",
+   "nih_file_listed": false,
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 359073,
+   "close_date": "2029-10-15",
+   "topics": [
+    "behavioral_intervention",
+    "clinical_trials",
+    "epidemiology",
+    "infrastructure"
+   ],
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) solicits applications that propose to conduct time-sensitive ancillary studies in conjunction with privately or publicly funded, active, ongoing clinical projects (parent projects). The parent project can be an interventional clinical trial, or a clinical study such as an observational study, or a disease-specific repository that will be actively…"
+  },
+  {
+   "notice_id": "RFA-AA-28-005",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-10",
+   "expiration_date": "2027-02-11",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U24"
+   ],
+   "primary_ic": "NIAAA",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute on Alcohol Abuse and Alcoholism"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/358821",
+   "nih_file_listed": false,
+   "clinical_trials": "Optional",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 358821,
+   "close_date": "2027-02-10",
+   "topics": [
+    "behavioral_intervention",
+    "clinical_trials",
+    "substance_use"
+   ],
+   "synopsis_truncated": "This NOFO is for the Administrative Resource component for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. Using advanced tools, the consortia will identify mechanisms and markers for prevention and intervention, standardize…"
+  },
+  {
+   "notice_id": "RFA-AA-28-006",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-10",
+   "expiration_date": "2027-02-11",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U24"
+   ],
+   "primary_ic": "NIAAA",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute on Alcohol Abuse and Alcoholism"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/358826",
+   "nih_file_listed": false,
+   "clinical_trials": "Optional",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 358826,
+   "close_date": "2027-02-10",
+   "topics": [
+    "behavioral_intervention",
+    "clinical_trials",
+    "substance_use"
+   ],
+   "synopsis_truncated": "This NOFO is for the Research Resource Cores for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. The goal is to identify mechanisms and markers for prevention and intervention. Within each consortium, Research Resource Cores will…"
+  },
+  {
+   "notice_id": "RFA-AA-28-007",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-10",
+   "expiration_date": "2027-02-11",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U01"
+   ],
+   "primary_ic": "NIAAA",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute on Alcohol Abuse and Alcoholism"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/358827",
+   "nih_file_listed": false,
+   "clinical_trials": "Optional",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 358827,
+   "close_date": "2027-02-10",
+   "topics": [
+    "behavioral_intervention",
+    "clinical_trials",
+    "substance_use"
+   ],
+   "synopsis_truncated": "This NOFO is for the Research Projects for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. One will focus on stress and negative effect; the other on neuroimmune and neuroinflammatory mechanisms. Each consortium will include…"
+  },
+  {
+   "notice_id": "RFA-AI-28-006",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-05-17",
+   "expiration_date": "2027-06-18",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "UM1"
+   ],
+   "primary_ic": "NIAID",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute of Allergy and Infectious Diseases"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/362957",
+   "nih_file_listed": false,
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 362957,
+   "close_date": "2027-06-17",
+   "topics": [
+    "clinical_trials",
+    "infectious_disease"
+   ],
+   "synopsis_truncated": "The purpose of this notice of funding opportunity (NOFO) is to solicit applications for the National Institute of Allergy and Infectious Diseases (NIAID) Division of Allergy, Immunology and Transplantation (DAIT) Clinical Data, Safety, and Statistical Centers (CDSSC). The CDSSC will provide operational and scientific support for the design, development, execution, and analysis of NIAID-funded…"
+  },
+  {
+   "notice_id": "RFA-DA-28-014",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-09",
+   "expiration_date": "2028-10-14",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U01"
+   ],
+   "primary_ic": "NIDA",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute on Drug Abuse"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/361205",
+   "nih_file_listed": false,
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 361205,
+   "close_date": "2028-10-13",
+   "topics": [
+    "clinical_trials",
+    "mental_health"
+   ],
+   "synopsis_truncated": "The NIH BRAIN Initiative's Brain Behavior Quantification and Synchronization (BBQS) Program is seeking applications proposing transdisciplinary whole-organism research that will lead to a more sophisticated understanding of how the brain functions to guide complex behavior in natural settings. The purpose of this funding opportunity is to support the development and validation of: (1) new…"
+  },
+  {
+   "notice_id": "RFA-DA-28-015",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-09",
+   "expiration_date": "2027-02-10",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U01"
+   ],
+   "primary_ic": "NIDA",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute on Drug Abuse"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/362313",
+   "nih_file_listed": false,
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 362313,
+   "close_date": "2027-02-09",
    "topics": [
     "clinical_trials",
     "infrastructure"
    ],
-   "synopsis_truncated": "NIH established a clinical genomics infrastructure to develop an openly accessible knowledge base that promotes data sharing and provides standardized infrastructure and tools for determining the clinical relevance of genetic variants through two initiatives: the Clinical Genomics Resource (ClinGen) and the Clinical Variant Database (ClinVar) of clinical variation. ClinGen defines the clinical…"
+   "synopsis_truncated": "The NIH Blueprint (a consortium of NIH Institutes that support neuroscience research) seeks to advance its mission by supporting the development, optimization, validation, and application of germline and somatic transgenic and gene-editing approaches in experimental systems modeling key features of human brain anatomy, circuitry, cognition, behavior, and lifespan. Previously, Blueprint supported…"
   },
   {
-   "notice_id": "PAR-28-053",
+   "notice_id": "RFA-DK-28-112",
    "source": "nih",
-   "doctype": "PAR",
-   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
-   "release_date": "2026-12-03",
+   "doctype": "RFA",
+   "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
+   "release_date": "2026-12-07",
    "open_date": "2027-05-01",
-   "expiration_date": "2029-10-02",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "R61",
-    "R33"
-   ],
-   "primary_ic": "NINDS",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of Neurological Disorders and Stroke"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/361370",
-   "nih_file_listed": false,
-   "clinical_trials": "Not_Allowed",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 361370,
-   "award_ceiling": "350000",
-   "close_date": "2029-10-01",
-   "topics": [
-    "clinical_trials",
-    "substance_use"
-   ],
-   "synopsis_truncated": "This NOFO is to support applications to conduct pharmacodynamic, pharmacokinetic, and efficacy studies to demonstrate that proposed therapeutic agent(s) have sufficient biological activity to warrant further development as therapeutics for disorders supported by participating ICs or for non-opioid analgesic therapeutics with little or no addiction liability as a part of the NIH Helping to End…"
-  },
-  {
-   "notice_id": "PAR-28-054",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
-   "release_date": "2026-12-03",
-   "open_date": "2027-05-01",
-   "expiration_date": "2029-10-02",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "R61",
-    "R33"
-   ],
-   "primary_ic": "NINDS",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Institute of Neurological Disorders and Stroke"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/361369",
-   "nih_file_listed": false,
-   "clinical_trials": "Not_Allowed",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 361369,
-   "award_ceiling": "350000",
-   "close_date": "2029-10-01",
-   "topics": [
-    "aging",
-    "cardiovascular",
-    "clinical_trials",
-    "substance_use"
-   ],
-   "synopsis_truncated": "The National Institute of Neurological Disorders and Stroke, National Institute of Aging, the NIH Helping to End Addiction Long Term (HEAL) initiative, and other participating ICs support applications to develop in vitro, ex vivo or in vivo assays and conduct screening efforts. Assays utilizing New Approach Methodologies (NAMs) may be used when appropriate. This is with the goal of identifying…"
-  },
-  {
-   "notice_id": "PAR-28-066",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
-   "release_date": "2026-12-03",
-   "open_date": "2026-12-25",
-   "expiration_date": "2030-01-26",
-   "due_dates": [],
-   "next_due_date": null,
-   "activity_codes": [
-    "DP2"
-   ],
-   "primary_ic": "NEI",
-   "parent_ic": "NIH",
-   "issuing_orgs": [
-    "National Eye Institute"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/360646",
-   "nih_file_listed": false,
-   "clinical_trials": "Not_Allowed",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 360646,
-   "award_ceiling": "300000",
-   "close_date": "2030-01-25",
-   "topics": [
-    "clinical_trials"
-   ],
-   "synopsis_truncated": "The Early-Stage Investigator Visionary Award supports postdoctoral and other candidates in non-independent equivalent positions with early-stage investigator status or newly independent Early Stage Investigators of exceptional creativity who propose novel, original and insightful research studies within the mission of the corresponding participating funding institute or center. Applications…"
-  },
-  {
-   "notice_id": "PAR-28-067",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
-   "release_date": "2026-12-03",
-   "open_date": "2026-12-25",
-   "expiration_date": "2029-09-26",
+   "expiration_date": "2030-05-31",
    "due_dates": [],
    "next_due_date": null,
    "activity_codes": [
     "P30"
    ],
-   "primary_ic": "NEI",
+   "primary_ic": "NIDDK",
    "parent_ic": "NIH",
    "issuing_orgs": [
-    "National Eye Institute"
+    "National Institute of Diabetes and Digestive and Kidney Diseases"
    ],
-   "url": "https://www.grants.gov/search-results-detail/361426",
+   "url": "https://www.grants.gov/search-results-detail/363052",
    "nih_file_listed": false,
-   "clinical_trials": "Not_Allowed",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 361426,
-   "award_ceiling": "400000",
-   "close_date": "2029-09-25",
+   "clinical_trials": "Optional",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 363052,
+   "close_date": "2030-05-30",
    "topics": [
-    "clinical_trials"
+    "clinical_trials",
+    "training_and_career"
    ],
-   "synopsis_truncated": "The NEI Center Core Grant combines three or more Resource and/or Service Cores for a group of R01 investigators to enhance their research, consolidate resources, avoid duplication of efforts, and/or contribute to cost effectiveness by providing a service with lower costs or higher quality than could be attempted for independent projects by several individual Program Directors/Principal…"
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) invites applications for NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional). These Core Centers are part of an integrated program of biomedical and translational research supporting our cystic fibrosis, diabetes, nutrition, obesity, liver and digestive diseases research. They enhance multidisciplinary collaboration, rigor…"
   },
   {
-   "notice_id": "PAR-28-068",
+   "notice_id": "RFA-DK-28-212",
    "source": "nih",
-   "doctype": "PAR",
-   "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
-   "release_date": "2026-12-03",
-   "open_date": "2026-12-25",
-   "expiration_date": "2029-09-26",
+   "doctype": "RFA",
+   "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-05",
+   "expiration_date": "2027-03-06",
    "due_dates": [],
    "next_due_date": null,
    "activity_codes": [
-    "UG1"
+    "U01"
    ],
-   "primary_ic": "NEI",
+   "primary_ic": "NIDDK",
    "parent_ic": "NIH",
    "issuing_orgs": [
-    "National Eye Institute"
+    "National Institute of Diabetes and Digestive and Kidney Diseases"
    ],
-   "url": "https://www.grants.gov/search-results-detail/361394",
+   "url": "https://www.grants.gov/search-results-detail/360621",
    "nih_file_listed": false,
    "clinical_trials": "Optional",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 361394,
-   "close_date": "2029-09-25",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 360621,
+   "award_ceiling": "500000",
+   "close_date": "2027-03-05",
    "topics": [
-    "behavioral_intervention",
-    "clinical_trials"
+    "clinical_trials",
+    "data_science_ai"
    ],
-   "synopsis_truncated": "The National Eye Institute (NEI) supports collaborative clinical vision research that addresses the burden, causes, diagnosis, prevention, treatment, and rehabilitation of eye and vision conditions across the lifespan. This funding opportunity supports complex, high-impact clinical research requiring substantial coordination, specialized resources, or enhanced NIH oversight. It provides a…"
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) requests applications for Genomic Research Centers (GRCs) and a Data Science Core for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and…"
   },
   {
-   "notice_id": "RFA-NS-28-016",
+   "notice_id": "RFA-DK-28-215",
    "source": "nih",
    "doctype": "RFA",
-   "title": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)",
-   "release_date": "2026-12-03",
-   "open_date": "2026-12-26",
-   "expiration_date": "2027-01-27",
+   "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-10",
+   "expiration_date": "2027-02-11",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "U24"
+   ],
+   "primary_ic": "NIDDK",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute of Diabetes and Digestive and Kidney Diseases"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/360622",
+   "nih_file_listed": false,
+   "clinical_trials": "Optional",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 360622,
+   "award_ceiling": "1000000",
+   "close_date": "2027-02-10",
+   "topics": [
+    "clinical_trials",
+    "implementation_science"
+   ],
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) requests applications for the Data Coordinating Center (DCC) for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and progression and develop new…"
+  },
+  {
+   "notice_id": "RFA-NS-28-015",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-19",
+   "expiration_date": "2027-02-20",
    "due_dates": [],
    "next_due_date": null,
    "activity_codes": [
@@ -674,210 +628,960 @@
    "issuing_orgs": [
     "National Institute of Neurological Disorders and Stroke"
    ],
-   "url": "https://www.grants.gov/search-results-detail/356204",
+   "url": "https://www.grants.gov/search-results-detail/361452",
    "nih_file_listed": false,
-   "clinical_trials": "Optional",
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 361452,
+   "award_ceiling": "1350000",
+   "close_date": "2027-02-19",
+   "topics": [
+    "aging",
+    "clinical_trials"
+   ],
+   "synopsis_truncated": "This notice of funding opportunity (NOFO) is intended to support collaborative research teams of three to six Principal Investigators (PIs) to elucidate neurodegenerative mechanisms of Alzheimer’s disease-related dementias (ADRD) and better understand their co-pathologies, mixed etiologies, and disease heterogeneity. Interdisciplinary teams are expected to integrate state-of-the-art technologies…"
+  },
+  {
+   "notice_id": "RFA-NS-28-017",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-26",
+   "expiration_date": "2028-09-29",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "UG3",
+    "UH3"
+   ],
+   "primary_ic": "NINDS",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/360385",
+   "nih_file_listed": false,
+   "clinical_trials": "Required",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 360385,
+   "award_ceiling": "550000",
+   "close_date": "2028-09-28",
+   "topics": [
+    "behavioral_intervention",
+    "clinical_trials",
+    "implementation_science"
+   ],
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) solicits cooperative agreement applications for multi-site clinical trials testing the comparative effectiveness of existing medications, nonpharmacologic, and/or multimodal therapies for pain prevention or management. Trials must align with the NIH HEAL Initiative's mission and research interests and may evaluate preventive or treatment strategies for…"
+  },
+  {
+   "notice_id": "RFA-NS-28-018",
+   "source": "nih",
+   "doctype": "RFA",
+   "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+   "release_date": "2026-12-07",
+   "open_date": "2027-01-19",
+   "expiration_date": "2027-10-22",
+   "due_dates": [],
+   "next_due_date": null,
+   "activity_codes": [
+    "R61",
+    "R33"
+   ],
+   "primary_ic": "NINDS",
+   "parent_ic": "NIH",
+   "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/361451",
+   "nih_file_listed": false,
+   "clinical_trials": "Not_Allowed",
+   "updated_at": "2026-12-14T10:30:06Z",
+   "grants_gov_id": 361451,
+   "close_date": "2027-10-21",
+   "topics": [
+    "aging",
+    "clinical_trials"
+   ],
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) invites applications to study how exposome factors experienced across the lifespan contribute to the onset and progression of Alzheimer's Disease Related Dementias (ADRD). Allowable research proposals will include mechanistic, translational, and/or human subject studies that aim to identify exposome factors that drive ADRD and to determine their…"
+  },
+  {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Cancer Institute"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
+   "notice_id": "NOT-CA-27-007",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NCI",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Request for Information (RFI) to Advance Capabilities at the National Cancer Institute Center for Functional Precision Medicine",
+   "topics": [
+    "cancer"
+   ],
    "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 356204,
-   "award_ceiling": "1500000",
-   "close_date": "2027-01-26",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-007.html",
+   "synopsis_truncated": null
+  },
+  {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute on Deafness and Other Communication Disorders"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
+   "notice_id": "NOT-DC-27-011",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIDCD",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Notice of Early Expiration of PAR-25-020 \"Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)\"",
    "topics": [
     "clinical_trials"
    ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-DC-27-011.html",
+   "synopsis_truncated": null
+  },
+  {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute of General Medical Sciences"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
+   "notice_id": "NOT-GM-27-002",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIGMS",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Request for Information (RFI): CryoEM and CryoET- Current Challenges and Future Needs",
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-002.html",
+   "synopsis_truncated": null
+  },
+  {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute of General Medical Sciences"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
+   "notice_id": "NOT-GM-27-003",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIGMS",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Notice of Early Expiration of PAR-26-138 \"National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)\"",
+   "topics": [
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-003.html",
+   "synopsis_truncated": null
+  },
+  {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute of General Medical Sciences"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
+   "notice_id": "NOT-GM-27-005",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIGMS",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Notice of Office Hour for Biomedical Undergraduate Research Training (BURT) Program Applicants",
+   "topics": [
+    "training_and_career"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-005.html",
+   "synopsis_truncated": null
+  },
+  {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute on Minority Health and Health Disparities"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
+   "notice_id": "NOT-MD-27-002",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIMHD",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Notice of NIMHD Participation in PA-25-168, \"Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)\"",
+   "topics": [
+    "training_and_career"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MD-27-002.html",
+   "synopsis_truncated": null
+  },
+  {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute of Mental Health"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
+   "notice_id": "NOT-MH-27-005",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIMH",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Notice of Participation of NIMH In PAR-25-059, \"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)\"",
+   "topics": [
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-005.html",
+   "synopsis_truncated": null
+  },
+  {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute of Mental Health"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
+   "notice_id": "NOT-MH-27-006",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIMH",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Notice of Participation of NIMH In PAR-25-225,\"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical Trial Not Allowed)\"",
+   "topics": [
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-006.html",
+   "synopsis_truncated": null
+  },
+  {
+   "activity_codes": [],
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
+   "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": true,
+   "notice_id": "NOT-NS-27-004",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NINDS",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Notice of Early Expiration of RFA-NS-24-031 \"BRAIN Initiative: Preclinical Proof of Concept for Novel Recording and Modulation Technologies in the Human CNS (R18 - Clinical Trial Not Allowed)\"",
+   "topics": [
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-004.html",
+   "synopsis_truncated": null
+  },
+  {
+   "activity_codes": [
+    "UG3",
+    "UH3"
+   ],
+   "clinical_trials": "Required",
+   "close_date": "2029-11-09",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2029-11-10",
+   "grants_gov_id": 362108,
+   "issuing_orgs": [
+    "National Center for Complementary and Integrative Health"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-010",
+   "open_date": "2027-01-09",
+   "parent_ic": "NIH",
+   "primary_ic": "NCCIH",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+   "topics": [
+    "clinical_trials",
+    "implementation_science"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/362108",
+   "synopsis_truncated": "The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evidence-based interventions and/or implementation strategies across different populations, settings, and health outcomes. This NOFO supports large, well-designed pragmatic trials that test how effective interventions and implementation strategies are in real-world…"
+  },
+  {
+   "activity_codes": [
+    "UG3",
+    "UH3"
+   ],
+   "clinical_trials": "Required",
+   "close_date": "2029-11-07",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2029-11-08",
+   "grants_gov_id": 361522,
+   "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-087",
+   "open_date": "2027-01-03",
+   "parent_ic": "NIH",
+   "primary_ic": "NINDS",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
+   "topics": [
+    "clinical_trials",
+    "implementation_science",
+    "infrastructure"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/361522",
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) supports clinical trials conducted within a Clinical Trial Research Network funded by a participating NIH Institute. Applicants are encouraged to consult with the appropriate NIH-funded Clinical Trial Research Network to determine the feasibility of conducting the proposed study within that Network prior to submitting an application under this NOFO. The…"
+  },
+  {
+   "activity_codes": [
+    "RP1"
+   ],
+   "clinical_trials": "Not_Allowed",
+   "close_date": "2027-02-03",
+   "doctype": "RFA",
+   "due_dates": [],
+   "expiration_date": "2027-02-04",
+   "grants_gov_id": 363861,
+   "issuing_orgs": [
+    "National Institute of Environmental Health Sciences"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "RFA-ES-27-009",
+   "open_date": "2027-01-03",
+   "parent_ic": "NIH",
+   "primary_ic": "NIEHS",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+   "topics": [
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/363861",
+   "synopsis_truncated": "The purpose of this NOFO is to support mechanistic research to understand how exposure to metals, metal-containing compounds, and their mixtures alters biological processes relevant to human health. Of particular interest are studies that elucidate the absorption, distribution, transport, cellular trafficking, biological interactions, and mechanisms of action of metals, including mechanisms…"
+  },
+  {
+   "activity_codes": [
+    "R24"
+   ],
+   "clinical_trials": "Optional",
+   "close_date": "2029-06-26",
+   "doctype": "RFA",
+   "due_dates": [],
+   "expiration_date": "2029-06-27",
+   "grants_gov_id": 361448,
+   "issuing_orgs": [
+    "National Institute of Mental Health"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "RFA-MH-28-100",
+   "open_date": "2027-05-24",
+   "parent_ic": "NIH",
+   "primary_ic": "NIMH",
+   "release_date": "2026-12-04",
+   "source": "nih",
+   "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
+   "topics": [
+    "clinical_trials",
+    "infectious_disease"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/361448",
+   "synopsis_truncated": "This notice of funding opportunity (NOFO) solicits applications to develop web-accessible data archives to capture, store, and curate data related to the Brain Research Through Advancing Innovative Neurotechnologies® (BRAIN) Initiative activities. The data archives teams will work with the research community to incorporate software tools that allow users to analyze and visualize the data and will…"
+  },
+  {
+   "activity_codes": [
+    "R01"
+   ],
+   "clinical_trials": "Optional",
+   "close_date": "2030-03-05",
+   "doctype": "PA",
+   "due_dates": [],
+   "expiration_date": "2030-03-06",
+   "grants_gov_id": 360639,
+   "issuing_orgs": [
+    "Fogarty International Center"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PA-28-023",
+   "open_date": "2027-01-05",
+   "parent_ic": "NIH",
+   "primary_ic": "FIC",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
+   "topics": [
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/360639",
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) encourages the submission of collaborative research grant applications between investigators in the U.S. and Finland in areas of biomedical and behavioral research that are of mutual interest to the Research Council of Finland (RCF) and NIH under a bilateral partnership program. Proposed projects must be related to the programmatic interests of one or…"
+  },
+  {
+   "activity_codes": [
+    "R34"
+   ],
+   "award_ceiling": "350000",
+   "clinical_trials": "Required",
+   "close_date": "2030-03-16",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2030-03-17",
+   "grants_gov_id": 362101,
+   "issuing_orgs": [
+    "National Center for Complementary and Integrative Health"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-011",
+   "open_date": "2027-01-16",
+   "parent_ic": "NIH",
+   "primary_ic": "NCCIH",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
+   "topics": [
+    "clinical_trials",
+    "implementation_science",
+    "methods_and_statistics"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/362101",
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) invites applications for feasibility studies that will help researchers design and conduct future definitive clinical trials, such as efficacy, effectiveness, pragmatic, dissemination and implementation, or phase II and later trials. Feasibility trials are often necessary to design or plan the subsequent definitive clinical trial. Feasibility studies…"
+  },
+  {
+   "activity_codes": [
+    "U42"
+   ],
+   "award_ceiling": "300000",
+   "clinical_trials": "Not_Allowed",
+   "close_date": "2028-01-25",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2028-01-26",
+   "grants_gov_id": 362278,
+   "issuing_orgs": [
+    "ORIP"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-018",
+   "open_date": "2026-12-25",
+   "parent_ic": "NIH",
+   "primary_ic": "ORIP",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
+   "topics": [
+    "clinical_trials",
+    "infectious_disease",
+    "training_and_career"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/362278",
+   "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) invites applications for continued support of the National Swine Resource and Research Center (NSRRC), a centralized national resource that creates, breeds, cryopreserves, and distributes genetically modified models for biomedical research. By providing consistent, high-quality, specific pathogen-free models, the NSRRC supports rigorous, reproducible…"
+  },
+  {
+   "activity_codes": [
+    "R24"
+   ],
+   "award_ceiling": "750000",
+   "clinical_trials": "Not_Allowed",
+   "close_date": "2027-05-25",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2027-05-26",
+   "grants_gov_id": 362575,
+   "issuing_orgs": [
+    "National Institute of General Medical Sciences"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-025",
+   "open_date": "2027-04-25",
+   "parent_ic": "NIH",
+   "primary_ic": "NIGMS",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program (R24 - Clinical Trial Not Allowed)",
+   "topics": [
+    "clinical_trials",
+    "training_and_career"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/362575",
+   "synopsis_truncated": "This funding opportunity announcement encourages applications for a Resource Center as part of the Support for Research Excellence (SuRE) program to develop and sustain research excellence at U.S. higher education institutions that receive limited NIH research support. The Resource Center will: (1) assist SuRE-eligible institutions to build research capacity, (2) conduct outreach and training to…"
+  },
+  {
+   "activity_codes": [
+    "R24"
+   ],
+   "award_ceiling": "175000",
+   "clinical_trials": "Not_Allowed",
+   "close_date": "2029-05-25",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2029-05-26",
+   "grants_gov_id": 359827,
+   "issuing_orgs": [
+    "Eunice Kennedy Shriver National Institute of Child Health and Human Development"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-030",
+   "open_date": "2027-04-25",
+   "parent_ic": "NIH",
+   "primary_ic": "NICHD",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+   "topics": [
+    "clinical_trials",
+    "infrastructure"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/359827",
+   "synopsis_truncated": "NIH established a clinical genomics infrastructure to develop an openly accessible knowledge base that promotes data sharing and provides standardized infrastructure and tools for determining the clinical relevance of genetic variants through two initiatives: the Clinical Genomics Resource (ClinGen) and the Clinical Variant Database (ClinVar) of clinical variation. ClinGen defines the clinical…"
+  },
+  {
+   "activity_codes": [
+    "R61",
+    "R33"
+   ],
+   "award_ceiling": "350000",
+   "clinical_trials": "Not_Allowed",
+   "close_date": "2029-10-01",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2029-10-02",
+   "grants_gov_id": 361370,
+   "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-053",
+   "open_date": "2027-05-01",
+   "parent_ic": "NIH",
+   "primary_ic": "NINDS",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
+   "topics": [
+    "clinical_trials",
+    "substance_use"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/361370",
+   "synopsis_truncated": "This NOFO is to support applications to conduct pharmacodynamic, pharmacokinetic, and efficacy studies to demonstrate that proposed therapeutic agent(s) have sufficient biological activity to warrant further development as therapeutics for disorders supported by participating ICs or for non-opioid analgesic therapeutics with little or no addiction liability as a part of the NIH Helping to End…"
+  },
+  {
+   "activity_codes": [
+    "R61",
+    "R33"
+   ],
+   "award_ceiling": "350000",
+   "clinical_trials": "Not_Allowed",
+   "close_date": "2029-10-01",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2029-10-02",
+   "grants_gov_id": 361369,
+   "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-054",
+   "open_date": "2027-05-01",
+   "parent_ic": "NIH",
+   "primary_ic": "NINDS",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
+   "topics": [
+    "aging",
+    "cardiovascular",
+    "clinical_trials",
+    "substance_use"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/361369",
+   "synopsis_truncated": "The National Institute of Neurological Disorders and Stroke, National Institute of Aging, the NIH Helping to End Addiction Long Term (HEAL) initiative, and other participating ICs support applications to develop in vitro, ex vivo or in vivo assays and conduct screening efforts. Assays utilizing New Approach Methodologies (NAMs) may be used when appropriate. This is with the goal of identifying…"
+  },
+  {
+   "activity_codes": [
+    "DP2"
+   ],
+   "award_ceiling": "300000",
+   "clinical_trials": "Not_Allowed",
+   "close_date": "2030-01-25",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2030-01-26",
+   "grants_gov_id": 360646,
+   "issuing_orgs": [
+    "National Eye Institute"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-066",
+   "open_date": "2026-12-25",
+   "parent_ic": "NIH",
+   "primary_ic": "NEI",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
+   "topics": [
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/360646",
+   "synopsis_truncated": "The Early-Stage Investigator Visionary Award supports postdoctoral and other candidates in non-independent equivalent positions with early-stage investigator status or newly independent Early Stage Investigators of exceptional creativity who propose novel, original and insightful research studies within the mission of the corresponding participating funding institute or center. Applications…"
+  },
+  {
+   "activity_codes": [
+    "P30"
+   ],
+   "award_ceiling": "400000",
+   "clinical_trials": "Not_Allowed",
+   "close_date": "2029-09-25",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2029-09-26",
+   "grants_gov_id": 361426,
+   "issuing_orgs": [
+    "National Eye Institute"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-067",
+   "open_date": "2026-12-25",
+   "parent_ic": "NIH",
+   "primary_ic": "NEI",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
+   "topics": [
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/361426",
+   "synopsis_truncated": "The NEI Center Core Grant combines three or more Resource and/or Service Cores for a group of R01 investigators to enhance their research, consolidate resources, avoid duplication of efforts, and/or contribute to cost effectiveness by providing a service with lower costs or higher quality than could be attempted for independent projects by several individual Program Directors/Principal…"
+  },
+  {
+   "activity_codes": [
+    "UG1"
+   ],
+   "clinical_trials": "Optional",
+   "close_date": "2029-09-25",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2029-09-26",
+   "grants_gov_id": 361394,
+   "issuing_orgs": [
+    "National Eye Institute"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "PAR-28-068",
+   "open_date": "2026-12-25",
+   "parent_ic": "NIH",
+   "primary_ic": "NEI",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
+   "topics": [
+    "behavioral_intervention",
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/361394",
+   "synopsis_truncated": "The National Eye Institute (NEI) supports collaborative clinical vision research that addresses the burden, causes, diagnosis, prevention, treatment, and rehabilitation of eye and vision conditions across the lifespan. This funding opportunity supports complex, high-impact clinical research requiring substantial coordination, specialized resources, or enhanced NIH oversight. It provides a…"
+  },
+  {
+   "activity_codes": [
+    "RM1"
+   ],
+   "award_ceiling": "1500000",
+   "clinical_trials": "Optional",
+   "close_date": "2027-01-26",
+   "doctype": "RFA",
+   "due_dates": [],
+   "expiration_date": "2027-01-27",
+   "grants_gov_id": 356204,
+   "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+   ],
+   "next_due_date": null,
+   "nih_file_listed": false,
+   "notice_id": "RFA-NS-28-016",
+   "open_date": "2026-12-26",
+   "parent_ic": "NIH",
+   "primary_ic": "NINDS",
+   "release_date": "2026-12-03",
+   "source": "nih",
+   "title": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)",
+   "topics": [
+    "clinical_trials"
+   ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/356204",
    "synopsis_truncated": "The purpose of the NINDS Morris K. Udall Discovery Center Without Walls (DCWoW) initiative is to advance innovative discovery research in Parkinson's disease (PD) through interdisciplinary team science. The initiative brings together researchers to address a critical challenge through a single integrated project, with the immediate objective of understanding disease etiology and the broader goal…"
   },
   {
-   "notice_id": "PAR-27-039",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
-   "release_date": "2026-12-02",
-   "open_date": "2026-12-05",
-   "expiration_date": "2029-09-06",
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [
     "R43",
     "R44"
    ],
-   "primary_ic": "NIH",
-   "parent_ic": "NIH",
+   "clinical_trials": "Optional",
+   "close_date": "2029-09-05",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2029-09-06",
+   "grants_gov_id": 362576,
    "issuing_orgs": [
     "National Institutes of Health"
    ],
-   "url": "https://www.grants.gov/search-results-detail/362576",
+   "next_due_date": null,
    "nih_file_listed": false,
-   "clinical_trials": "Optional",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 362576,
-   "close_date": "2029-09-05",
+   "notice_id": "PAR-27-039",
+   "open_date": "2026-12-05",
+   "parent_ic": "NIH",
+   "primary_ic": "NIH",
+   "release_date": "2026-12-02",
+   "source": "nih",
+   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
    "topics": [
     "clinical_trials"
    ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/362576",
    "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports entrepreneurial development of the PD/PI."
   },
   {
-   "notice_id": "PAR-27-040",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)",
-   "release_date": "2026-12-02",
-   "open_date": "2026-12-05",
-   "expiration_date": "2029-09-06",
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [
     "R41",
     "R42"
    ],
-   "primary_ic": "NIH",
-   "parent_ic": "NIH",
+   "clinical_trials": "Optional",
+   "close_date": "2029-09-05",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2029-09-06",
+   "grants_gov_id": 362577,
    "issuing_orgs": [
     "National Institutes of Health"
    ],
-   "url": "https://www.grants.gov/search-results-detail/362577",
+   "next_due_date": null,
    "nih_file_listed": false,
-   "clinical_trials": "Optional",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 362577,
-   "close_date": "2029-09-05",
+   "notice_id": "PAR-27-040",
+   "open_date": "2026-12-05",
+   "parent_ic": "NIH",
+   "primary_ic": "NIH",
+   "release_date": "2026-12-02",
+   "source": "nih",
+   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)",
    "topics": [
     "clinical_trials"
    ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/362577",
    "synopsis_truncated": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports entrepreneurial development of the PD/PI."
   },
   {
-   "notice_id": "PAR-28-032",
-   "source": "nih",
-   "doctype": "PAR",
-   "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
-   "release_date": "2026-12-02",
-   "open_date": "2026-12-25",
-   "expiration_date": "2027-01-26",
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [
     "U24"
    ],
-   "primary_ic": "NCI",
-   "parent_ic": "NIH",
+   "clinical_trials": "Not_Allowed",
+   "close_date": "2027-01-25",
+   "doctype": "PAR",
+   "due_dates": [],
+   "expiration_date": "2027-01-26",
+   "grants_gov_id": 361606,
    "issuing_orgs": [
     "National Cancer Institute"
    ],
-   "url": "https://www.grants.gov/search-results-detail/361606",
+   "next_due_date": null,
    "nih_file_listed": false,
-   "clinical_trials": "Not_Allowed",
-   "updated_at": "2026-12-07T04:01:30Z",
-   "grants_gov_id": 361606,
-   "close_date": "2027-01-25",
+   "notice_id": "PAR-28-032",
+   "open_date": "2026-12-25",
+   "parent_ic": "NIH",
+   "primary_ic": "NCI",
+   "release_date": "2026-12-02",
+   "source": "nih",
+   "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
    "topics": [
     "behavioral_intervention",
     "cancer",
     "clinical_trials",
     "methods_and_statistics"
    ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://www.grants.gov/search-results-detail/361606",
    "synopsis_truncated": "The National Cancer Institute (NCI) is announcing its intent to issue a single source cooperative agreement award to Sloan Kettering Institute for Cancer Research to continue support for the Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium that will continue to focus on prevention, diagnosis, treatment, and mechanisms of treatment resistance in SCLC. Please see Section…"
   },
   {
-   "notice_id": "NOT-AR-27-001",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Pre-Application Webinars for the NIAMS P30 Centers Program (P30 - Clinical Trial Not Allowed)",
-   "release_date": "2026-11-30",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [],
-   "primary_ic": "NIAMS",
-   "parent_ic": "NIH",
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
    "issuing_orgs": [
     "National Institute of Arthritis and Musculoskeletal and Skin Diseases"
    ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-AR-27-001.html",
+   "next_due_date": null,
    "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
+   "notice_id": "NOT-AR-27-001",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NIAMS",
+   "release_date": "2026-11-30",
+   "source": "nih",
+   "title": "Notice of Pre-Application Webinars for the NIAMS P30 Centers Program (P30 - Clinical Trial Not Allowed)",
    "topics": [
     "clinical_trials"
    ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-AR-27-001.html",
    "synopsis_truncated": null
   },
   {
-   "notice_id": "NOT-CA-27-009",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Pre-Application Webinar: PAR-CA-28-063, \"NCI Research Specialist (Clinician Scientist) Award (R50 Clinical Trial Not Allowed)\"",
-   "release_date": "2026-11-30",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [],
-   "primary_ic": "NCI",
-   "parent_ic": "NIH",
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
    "issuing_orgs": [
     "National Cancer Institute"
    ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-009.html",
+   "next_due_date": null,
    "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
+   "notice_id": "NOT-CA-27-009",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NCI",
+   "release_date": "2026-11-30",
+   "source": "nih",
+   "title": "Pre-Application Webinar: PAR-CA-28-063, \"NCI Research Specialist (Clinician Scientist) Award (R50 Clinical Trial Not Allowed)\"",
    "topics": [
     "clinical_trials"
    ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-009.html",
    "synopsis_truncated": null
   },
   {
-   "notice_id": "NOT-HG-27-001",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of NHGRI Participation in PAR-27-076 \"Lasker Clinical Research Scholar's Program (Si2/R00 Clinical Trial Optional)\"",
-   "release_date": "2026-11-30",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [],
-   "primary_ic": "NHGRI",
-   "parent_ic": "NIH",
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
    "issuing_orgs": [
     "National Human Genome Research Institute"
    ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-HG-27-001.html",
+   "next_due_date": null,
    "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
+   "notice_id": "NOT-HG-27-001",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NHGRI",
+   "release_date": "2026-11-30",
+   "source": "nih",
+   "title": "Notice of NHGRI Participation in PAR-27-076 \"Lasker Clinical Research Scholar's Program (Si2/R00 Clinical Trial Optional)\"",
    "topics": [
     "clinical_trials"
    ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-HG-27-001.html",
    "synopsis_truncated": null
   },
   {
-   "notice_id": "NOT-LM-27-002",
-   "source": "nih",
-   "doctype": "NOT",
-   "title": "Notice of Informational Webinar for RFA-LM-28-001: NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and SI (T15 Independent Clinical Trial Not Allowed)",
-   "release_date": "2026-11-30",
-   "open_date": null,
-   "expiration_date": null,
-   "due_dates": [],
-   "next_due_date": null,
    "activity_codes": [],
-   "primary_ic": "NLM",
-   "parent_ic": "NIH",
+   "clinical_trials": null,
+   "doctype": "NOT",
+   "due_dates": [],
+   "expiration_date": null,
    "issuing_orgs": [
     "National Library of Medicine"
    ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-LM-27-002.html",
+   "next_due_date": null,
    "nih_file_listed": true,
-   "clinical_trials": null,
-   "updated_at": "2026-12-07T04:01:30Z",
+   "notice_id": "NOT-LM-27-002",
+   "open_date": null,
+   "parent_ic": "NIH",
+   "primary_ic": "NLM",
+   "release_date": "2026-11-30",
+   "source": "nih",
+   "title": "Notice of Informational Webinar for RFA-LM-28-001: NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and SI (T15 Independent Clinical Trial Not Allowed)",
    "topics": [
     "clinical_trials",
     "data_science_ai",
     "training_and_career"
    ],
+   "updated_at": "2026-12-07T04:01:30Z",
+   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-LM-27-002.html",
    "synopsis_truncated": null
   },
   {

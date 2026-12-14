@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "U24"
+  ],
+  "award_ceiling": "1000000",
+  "clinical_trials": "Optional",
+  "close_date": "2027-02-10",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-02-11",
+  "grants_gov_id": 360622,
+  "issuing_orgs": [
+    "National Institute of Diabetes and Digestive and Kidney Diseases"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-DK-28-215",
+  "open_date": "2027-01-10",
+  "parent_ic": "NIH",
+  "primary_ic": "NIDDK",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) requests applications for the Data Coordinating Center (DCC) for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and progression and develop new diagnostic biomarkers and outcome predictors to advance precision medicine for all IBD patients. The DCC will coordinate all IBDGC activities, including common protocol development for participant enrollment, data collection and dissemination and collaborations with the IBD research community.",
+  "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)",
+  "topics": [
+    "clinical_trials",
+    "implementation_science"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/360622"
+}

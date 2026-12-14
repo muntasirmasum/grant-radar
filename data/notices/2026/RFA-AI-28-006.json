@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "UM1"
+  ],
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-06-17",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-06-18",
+  "grants_gov_id": 362957,
+  "issuing_orgs": [
+    "National Institute of Allergy and Infectious Diseases"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-AI-28-006",
+  "open_date": "2027-05-17",
+  "parent_ic": "NIH",
+  "primary_ic": "NIAID",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "The purpose of this notice of funding opportunity (NOFO) is to solicit applications for the National Institute of Allergy and Infectious Diseases (NIAID) Division of Allergy, Immunology and Transplantation (DAIT) Clinical Data, Safety, and Statistical Centers (CDSSC). The CDSSC will provide operational and scientific support for the design, development, execution, and analysis of NIAID-funded clinical research in the following disease areas: allergic diseases and asthma, autoimmune diseases, and transplantation.",
+  "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
+  "topics": [
+    "clinical_trials",
+    "infectious_disease"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/362957"
+}

@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "U01"
+  ],
+  "clinical_trials": "Optional",
+  "close_date": "2027-02-10",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-02-11",
+  "grants_gov_id": 358827,
+  "issuing_orgs": [
+    "National Institute on Alcohol Abuse and Alcoholism"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-AA-28-007",
+  "open_date": "2027-01-10",
+  "parent_ic": "NIH",
+  "primary_ic": "NIAAA",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "This NOFO is for the Research Projects for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. One will focus on stress and negative effect; the other on neuroimmune and neuroinflammatory mechanisms. Each consortium will include coordinated, hypothesis-driven Research Projects, an Administrative Resource Core, and an optional Research Resource Core. Research projects will use advanced tools across biological levels, standardize protocols and measures, and share harmonized data and resources to strengthen reproducibility and identify mechanisms relevant to prevention and intervention.",
+  "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+  "topics": [
+    "behavioral_intervention",
+    "clinical_trials",
+    "substance_use"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/358827"
+}

@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "R61",
+    "R33"
+  ],
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2027-10-21",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-10-22",
+  "grants_gov_id": 361451,
+  "issuing_orgs": [
+    "National Institute of Neurological Disorders and Stroke"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-NS-28-018",
+  "open_date": "2027-01-19",
+  "parent_ic": "NIH",
+  "primary_ic": "NINDS",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) invites applications to study how exposome factors experienced across the lifespan contribute to the onset and progression of Alzheimer's Disease Related Dementias (ADRD). Allowable research proposals will include mechanistic, translational, and/or human subject studies that aim to identify exposome factors that drive ADRD and to determine their underlying mechanisms. This initiative is expected to identify how exposome factors contribute to ADRD pathogenesis. This initiative is further expected to identify potential interventions for ADRD that prevent disease, promote resilience, and/or slow disease progression.",
+  "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+  "topics": [
+    "aging",
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/361451"
+}

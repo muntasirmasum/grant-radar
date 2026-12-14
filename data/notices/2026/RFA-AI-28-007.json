@@ -1,0 +1,30 @@
+{
+  "activity_codes": [
+    "UM1"
+  ],
+  "clinical_trials": "Required",
+  "close_date": "2027-05-28",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-05-29",
+  "grants_gov_id": 362950,
+  "issuing_orgs": [
+    "National Institute of Allergy and Infectious Diseases"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-AI-28-007",
+  "open_date": "2027-04-28",
+  "parent_ic": "NIH",
+  "primary_ic": "NIAID",
+  "release_date": "2026-12-11",
+  "source": "nih",
+  "synopsis": "The purpose of this notice of funding opportunity (NOFO) is to support Centers as part of the Childhood Asthma in Urban Settings Clinical Research Network. This network designs and conducts multi-site clinical studies and trials aimed at developing effective interventions or asthma prevention strategies for children living in low-income urban settings who experience a disproportionately high asthma burden.",
+  "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)",
+  "topics": [
+    "behavioral_intervention",
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/362950"
+}

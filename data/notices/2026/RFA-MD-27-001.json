@@ -1,0 +1,31 @@
+{
+  "activity_codes": [
+    "U19"
+  ],
+  "clinical_trials": "Optional",
+  "close_date": "2027-01-29",
+  "doctype": "RFA",
+  "due_dates": [],
+  "expiration_date": "2027-01-30",
+  "grants_gov_id": 363217,
+  "issuing_orgs": [
+    "National Institute on Minority Health and Health Disparities"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "RFA-MD-27-001",
+  "open_date": "2026-12-29",
+  "parent_ic": "NIH",
+  "primary_ic": "NIMHD",
+  "release_date": "2026-12-11",
+  "source": "nih",
+  "synopsis": "The purpose of this Notice of Funding Opportunity (NOFO) is to support research that addresses the prevention, diagnosis, and treatment of cancers among American Indians and Alaska Natives (AI/AN), particularly those living in rural communities. The research objectives target overall cancer incidence and mortality, with the goal of making findings applicable and impactful in improving cancer outcomes in AI/AN patients and their families.",
+  "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
+  "topics": [
+    "behavioral_intervention",
+    "cancer",
+    "clinical_trials"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/363217"
+}

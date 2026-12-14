@@ -1,0 +1,32 @@
+{
+  "activity_codes": [
+    "RP1"
+  ],
+  "clinical_trials": "Not_Allowed",
+  "close_date": "2029-10-15",
+  "doctype": "PAR",
+  "due_dates": [],
+  "expiration_date": "2029-10-16",
+  "grants_gov_id": 359073,
+  "issuing_orgs": [
+    "National Institute of Arthritis and Musculoskeletal and Skin Diseases"
+  ],
+  "next_due_date": null,
+  "nih_file_listed": false,
+  "notice_id": "PAR-28-102",
+  "open_date": "2027-01-11",
+  "parent_ic": "NIH",
+  "primary_ic": "NIAMS",
+  "release_date": "2026-12-07",
+  "source": "nih",
+  "synopsis": "This Notice of Funding Opportunity (NOFO) solicits applications that propose to conduct time-sensitive ancillary studies in conjunction with privately or publicly funded, active, ongoing clinical projects (parent projects). The parent project can be an interventional clinical trial, or a clinical study such as an observational study, or a disease-specific repository that will be actively collecting patient samples or clinical data. The parent project(s) should provide a cohort of well-characterized patients, infrastructure, data, and biological samples for the ancillary study. In an effort to streamline the application process and sustain momentum in this critical research area, this NOFO supports both exploratory/developmental and standard research projects through a grant award instrument. Successful ancillary studies will enhance the scientific content and value of the parent projects, improve the research community's understanding of a disease or organ system and thus may identify novel targets for diagnosis, treatment, and prevention of disease.",
+  "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
+  "topics": [
+    "behavioral_intervention",
+    "clinical_trials",
+    "epidemiology",
+    "infrastructure"
+  ],
+  "updated_at": "2026-12-14T10:30:06Z",
+  "url": "https://www.grants.gov/search-results-detail/359073"
+}
