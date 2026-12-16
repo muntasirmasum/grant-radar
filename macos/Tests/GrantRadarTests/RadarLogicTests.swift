@@ -102,4 +102,32 @@ final class RadarLogicTests: XCTestCase {
         let noSyn = Notice(noticeId: "X1", title: "Test", synopsisTruncated: "Not available")
         XCTAssertNil(RadarLogic.cleanSynopsis(noSyn))
     }
+
+    func testTier1SearchMultiTermSynonymsTyposAndExclusions() {
+        let alzheimer = Notice(
+            noticeId: "RFA-AG-27-001",
+            doctype: "RFA",
+            title: "Alzheimer Disease Caregiving Interventions in Rural Communities",
+            activityCodes: ["R01"],
+            primaryIC: "NIA",
+            topics: ["aging", "health_disparities"],
+            synopsisTruncated: "Supports clinical trials testing behavioral support for caregivers."
+        )
+        let cancer = Notice(
+            noticeId: "PAR-27-010",
+            doctype: "PAR",
+            title: "Early Phase Oncology Drug Trials",
+            activityCodes: ["R21"],
+            primaryIC: "NCI",
+            topics: ["cancer", "clinical_trials"],
+            synopsisTruncated: "Investigator-initiated tumor therapeutics."
+        )
+        let corpus = [alzheimer, cancer]
+
+        XCTAssertEqual(RadarLogic.search(corpus, query: "NIA R01 rural").map(\.noticeId), ["RFA-AG-27-001"])
+        XCTAssertEqual(RadarLogic.search(corpus, query: "geriatric").map(\.noticeId), ["RFA-AG-27-001"])
+        XCTAssertEqual(RadarLogic.search(corpus, query: "alzhemer").map(\.noticeId), ["RFA-AG-27-001"])
+        XCTAssertEqual(RadarLogic.search(corpus, query: "trials -cancer").map(\.noticeId), ["RFA-AG-27-001"])
+        XCTAssertEqual(RadarLogic.search(corpus, query: "ic:NCI code:R21").map(\.noticeId), ["PAR-27-010"])
+    }
 }

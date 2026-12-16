@@ -1,4 +1,7 @@
 // Pure data logic. No DOM access: everything here is node-testable.
+import { searchScoreMap, fuseHybridScores } from "./search.js";
+
+export { parseQuery, searchScoreMap, fuseHybridScores, stem, synonymsFor, withinEditDistanceOne } from "./search.js";
 
 export const DEFAULT_PROFILE = {
   ics: ["NIA", "NIAAA", "NICHD", "NIMHD"],
@@ -171,14 +174,20 @@ export function chipCounts(items, profile, savedSet) {
   return Object.fromEntries(chips.map((c) => [c, applyChip(items, c, profile, savedSet).length]));
 }
 
-export function searchFilter(items, query) {
-  const q = (query || "").trim().toLowerCase();
+export function searchFilter(items, query, semanticScores = null) {
+  const q = (query || "").trim();
   if (!q) return items;
-  return items.filter((i) => (i.notice_id.toLowerCase() + " " + haystack(i)).includes(q));
+  const lex = searchScoreMap(items, q);
+  if (semanticScores && semanticScores.size > 0) {
+    const fused = fuseHybridScores(items, lex, semanticScores);
+    return items.filter((i) => fused.has(i.notice_id));
+  }
+  if (!lex) return items;
+  return items.filter((i) => lex.has(i.notice_id));
 }
 
-export function applyFacets(items, { query = "", ic = "", code = "", topic = "", openOnly = false, todayIso = "" } = {}) {
-  let out = searchFilter(items, query);
+export function applyFacets(items, { query = "", ic = "", code = "", topic = "", openOnly = false, todayIso = "", semanticScores = null } = {}) {
+  let out = searchFilter(items, query, semanticScores);
   if (ic) {
     const target = ic.toUpperCase();
     out = out.filter((i) => (i.primary_ic || "").toUpperCase() === target || (i.parent_ic || "").toUpperCase() === target);
@@ -196,8 +205,16 @@ export function applyFacets(items, { query = "", ic = "", code = "", topic = "",
   return out;
 }
 
-export function sortItems(items, sortBy, profile, todayIso) {
+export function sortItems(items, sortBy, profile, todayIso, scoreMap = null) {
   const copy = [...items];
+  if (sortBy === "relevance" && scoreMap) {
+    return copy.sort((a, b) => {
+      const sa = scoreMap.get(a.notice_id)?.score || 0;
+      const sb = scoreMap.get(b.notice_id)?.score || 0;
+      if (sb !== sa) return sb - sa;
+      return (b.release_date || "").localeCompare(a.release_date || "");
+    });
+  }
   if (sortBy === "deadline") {
     return copy.sort((a, b) => {
       const da = dueInfo(a, todayIso);
@@ -294,7 +311,7 @@ export function groupDeadlines(items, { scope = "all", query = "", ic = "", prof
 export function readUrlState(searchStr) {
   const params = new URLSearchParams(searchStr || "");
   const validChips = new Set(["all", "foryou", "opps", "nosi", "career", "policy", "saved"]);
-  const validSorts = new Set(["newest", "deadline", "match", "ceiling"]);
+  const validSorts = new Set(["newest", "relevance", "deadline", "match", "ceiling"]);
   const chip = validChips.has(params.get("chip")) ? params.get("chip") : "all";
   const sort = validSorts.has(params.get("sort")) ? params.get("sort") : "newest";
   return {

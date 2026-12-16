@@ -6,6 +6,7 @@ on:
     paths:
       - "site/**"
       - "data/notices.json"
+      - "data/embeddings.json"
       - ".github/workflows/pages-deploy.yml"
   workflow_dispatch:
   workflow_run:
@@ -35,6 +36,9 @@ jobs:
           fi
           if [ -f data/feed.xml ]; then
             cp data/feed.xml site/feed.xml
+          fi
+          if [ -f data/embeddings.json ]; then
+            cp data/embeddings.json site/embeddings.json
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

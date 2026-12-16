@@ -66,7 +66,7 @@ def _gg_url(ggid):
     return f"https://www.grants.gov/search-results-detail/{ggid}"
 
 
-def run(root, session, today, days=14, emit_only=False):
+def run(root, session, today, days=14, emit_only=False, with_embeddings=False):
     root = Path(root)
     taxonomy = json.loads((root / "data" / "taxonomy.json").read_text())
     institutes, topics_map = taxonomy["institutes"], taxonomy["topics"]
@@ -160,6 +160,10 @@ def run(root, session, today, days=14, emit_only=False):
         (raw / f"{nid}.html").write_text(html)
 
     payload = build_site_payload(list(merged_all.values()), now_iso, today.isoformat())
+    if with_embeddings:
+        from pipeline.semantic import update_embeddings_for_payload
+        embedded_n = update_embeddings_for_payload(root, payload)
+        stats["embedded"] = embedded_n
     (root / "data" / "notices.json").write_text(
         json.dumps(payload, indent=1, ensure_ascii=False) + "\n")
     (root / "data" / "feed.xml").write_text(build_rss(list(merged_all.values()), now_iso))
@@ -175,12 +179,14 @@ def main(argv=None):
     parser.add_argument("--days", type=int, default=14)
     parser.add_argument("--emit-only", action="store_true",
                         help="rebuild notices.json/feed.xml from item files, no fetching")
+    parser.add_argument("--with-embeddings", action="store_true",
+                        help="compute/update quantized semantic embeddings and similar grants")
     args = parser.parse_args(argv)
     root = Path(__file__).resolve().parent.parent
     session = requests.Session()
     session.headers["User-Agent"] = "grant-radar (github.com/muntasirmasum/grant-radar)"
     run(root=root, session=session, today=dt.date.today(),
-        days=args.days, emit_only=args.emit_only)
+        days=args.days, emit_only=args.emit_only, with_embeddings=args.with_embeddings)
 
 
 if __name__ == "__main__":

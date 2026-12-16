@@ -28,11 +28,17 @@ final class RadarStore: NSObject, ObservableObject, @preconcurrency UNUserNotifi
     static let calendarURL = "https://muntasirmasum.github.io/grant-radar/calendar.html"
 
     @Published var items: [Notice] = []
+    @Published var byId: [String: Notice] = [:]
     @Published var generatedAt: String?
     @Published var isRefreshing = false
     @Published var lastRefreshed: Date?
     @Published var errorMessage: String?
     @Published var statusToast: String?
+    @Published var semanticEnabled = false
+    @Published var semanticScores: [String: Double]?
+
+    private let semanticScorer = OnDeviceSemanticScorer()
+    private var semanticTask: Task<Void, Never>?
 
     @Published var profile: UserProfile {
         didSet { persistProfile() }
@@ -128,6 +134,7 @@ final class RadarStore: NSObject, ObservableObject, @preconcurrency UNUserNotifi
     private func applyPayload(_ payload: NoticesPayload) {
         let isFirstBaseline = seenIds.isEmpty
         items = payload.items
+        byId = Dictionary(uniqueKeysWithValues: payload.items.map { ($0.noticeId, $0) })
         generatedAt = payload.generatedAt
 
         let newItems = payload.items.filter { !seenIds.contains($0.noticeId) }
@@ -246,6 +253,22 @@ final class RadarStore: NSObject, ObservableObject, @preconcurrency UNUserNotifi
               let scheme = url.scheme?.lowercased(),
               scheme == "https" || scheme == "http" else { return }
         NSWorkspace.shared.open(url)
+    }
+
+    func updateSemanticSearch(query: String) {
+        semanticTask?.cancel()
+        let trimmed = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard semanticEnabled, !trimmed.isEmpty else {
+            semanticScores = nil
+            return
+        }
+        let snapshot = items
+        semanticTask = Task {
+            let scores = await semanticScorer.score(query: trimmed, items: snapshot)
+            if !Task.isCancelled {
+                self.semanticScores = scores
+            }
+        }
     }
 
     func showToast(_ message: String) {

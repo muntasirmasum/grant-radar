@@ -2,10 +2,11 @@ import { initTheme, fmtDateLong, esc, downloadText, showToast } from "./ui.js";
 import {
   DEFAULT_PROFILE, INSTITUTE_NAMES, applyChip, applyFacets, buildIcs,
   buildSavedCsv, buildSavedMarkdown, buildUrlQuery, chipCounts, closingSoon,
-  dueInfo, extractFacets, formatTopic, isOpportunity, matchReasons,
-  readUrlState, sortItems, weekLabel, weekMonday,
+  dueInfo, extractFacets, formatTopic, fuseHybridScores, isOpportunity,
+  readUrlState, searchScoreMap, sortItems, weekLabel, weekMonday,
 } from "./logic.js";
 import { renderCard, renderSoonRow } from "./cards.js";
+import { loadEmbeddingsIndex, semanticScoreQuery } from "./semantic.js";
 
 const PROFILE_KEY = "grant-radar.profile.v2";
 const SAVED_KEY = "grant-radar.saved.v1";
@@ -48,11 +49,16 @@ const state = {
   code: urlInit.code,
   topic: urlInit.topic,
   sort: urlInit.sort,
+  sortBeforeSearch: urlInit.sort === "relevance" ? "newest" : urlInit.sort,
   openOnly: urlInit.openOnly,
+  semanticEnabled: false,
+  semanticScores: null,
+  scoreMap: null,
   weeksShown: WEEKS_PER_PAGE,
   flatShown: FLAT_PAGE_SIZE,
   expanded: new Set(),
   topicsExpanded: new Set(),
+  similarExpanded: new Set(),
   todayIso: new Date().toISOString().slice(0, 10),
   profile: loadProfile(),
   hasCustomProfile: Boolean(loadJSON(PROFILE_KEY)),
@@ -80,6 +86,21 @@ function hasActiveFilters() {
   return Boolean(state.query.trim() || state.ic || state.code || state.topic || state.openOnly);
 }
 
+function computeScores() {
+  const q = state.query.trim();
+  if (!q) {
+    state.scoreMap = null;
+    return null;
+  }
+  const lex = searchScoreMap(state.items, q);
+  if (state.semanticScores && state.semanticScores.size > 0) {
+    state.scoreMap = fuseHybridScores(state.items, lex, state.semanticScores);
+  } else {
+    state.scoreMap = lex;
+  }
+  return state.scoreMap;
+}
+
 function facetedItems() {
   return applyFacets(state.items, {
     query: state.query,
@@ -88,12 +109,36 @@ function facetedItems() {
     topic: state.topic,
     openOnly: state.openOnly,
     todayIso: state.todayIso,
+    semanticScores: state.semanticEnabled ? state.semanticScores : null,
   });
 }
 
 function visibleItems() {
+  const scores = computeScores();
   const base = applyChip(facetedItems(), state.chip, state.profile, state.savedSet);
-  return sortItems(base, state.sort, state.profile, state.todayIso);
+  return sortItems(base, state.sort, state.profile, state.todayIso, scores);
+}
+
+let semanticSeq = 0;
+async function refreshSemanticScores() {
+  const seq = ++semanticSeq;
+  const q = state.query.trim();
+  if (!q || !state.semanticEnabled) {
+    state.semanticScores = null;
+    return;
+  }
+  const btn = document.getElementById("semantic-toggle");
+  const lex = searchScoreMap(state.items, q);
+  const anchorIds = lex ? [...lex.entries()].sort((a, b) => b[1].score - a[1].score).map(([id]) => id) : [];
+  const scores = await semanticScoreQuery(q, {
+    useNeural: true,
+    anchorIds,
+    onProgress: (msg) => { if (btn) btn.textContent = `✦ ${msg}`; },
+  });
+  if (seq !== semanticSeq) return;
+  if (btn) btn.textContent = "✦ Semantic AI";
+  state.semanticScores = scores;
+  renderAll();
 }
 
 function renderHeaderSummary() {
@@ -258,8 +303,11 @@ function renderFeed() {
     todayIso: state.todayIso,
     expanded: state.expanded,
     topicsExpanded: state.topicsExpanded,
+    similarExpanded: state.similarExpanded,
+    byId: state.byId,
     showReleaseDate: state.sort !== "newest",
   };
+  const cardHtml = (i) => renderCard(i, { ...ctx, scoreInfo: state.scoreMap?.get(i.notice_id) || null });
 
   // When sorted by newest without active search/facet filters (or on large tabs), group by week.
   // When actively filtering/searching or using a non-chronological sort, show a clean flat ranked list.
@@ -279,7 +327,7 @@ function renderFeed() {
     document.getElementById("feed").innerHTML = shownWeeks.map((wk) => {
       const list = groups.get(wk);
       return `<div class="week"><span>${weekLabel(wk)}</span><span class="week-count">${list.length}</span></div>` +
-        list.map((i) => renderCard(i, ctx)).join("");
+        list.map(cardHtml).join("");
     }).join("");
 
     summaryEl.textContent = renderedCount < allVisible.length
@@ -293,7 +341,7 @@ function renderFeed() {
     }
   } else {
     const shown = allVisible.slice(0, state.flatShown);
-    document.getElementById("feed").innerHTML = shown.map((i) => renderCard(i, ctx)).join("");
+    document.getElementById("feed").innerHTML = shown.map(cardHtml).join("");
     summaryEl.textContent = shown.length < allVisible.length
       ? `Showing ${shown.length} of ${allVisible.length}`
       : `${allVisible.length} ${allVisible.length === 1 ? "notice" : "notices"}`;
@@ -492,28 +540,53 @@ function wireEvents() {
     renderAll();
   });
 
-  // Search input + clear button
+  // Search input + clear button + auto-relevance sorting
   let timer;
   const searchEl = document.getElementById("search");
   const clearBtn = document.getElementById("search-clear");
+  const applySearchChange = (val) => {
+    const hadQuery = Boolean(state.query.trim());
+    const hasQuery = Boolean(val.trim());
+    state.query = val;
+    if (!hadQuery && hasQuery && state.sort === "newest") {
+      state.sortBeforeSearch = state.sort;
+      state.sort = "relevance";
+      document.getElementById("sort-by").value = "relevance";
+    } else if (hadQuery && !hasQuery && state.sort === "relevance") {
+      state.sort = state.sortBeforeSearch || "newest";
+      document.getElementById("sort-by").value = state.sort;
+      state.semanticScores = null;
+    }
+    state.weeksShown = WEEKS_PER_PAGE;
+    state.flatShown = FLAT_PAGE_SIZE;
+    renderAll();
+    if (state.semanticEnabled && hasQuery) refreshSemanticScores();
+  };
   searchEl.addEventListener("input", (e) => {
     clearBtn.hidden = !e.target.value;
     clearTimeout(timer);
-    timer = setTimeout(() => {
-      state.query = e.target.value;
-      state.weeksShown = WEEKS_PER_PAGE;
-      state.flatShown = FLAT_PAGE_SIZE;
-      renderAll();
-    }, 180);
+    timer = setTimeout(() => applySearchChange(e.target.value), 180);
   });
   clearBtn.addEventListener("click", () => {
     searchEl.value = "";
     clearBtn.hidden = true;
-    state.query = "";
-    state.weeksShown = WEEKS_PER_PAGE;
-    state.flatShown = FLAT_PAGE_SIZE;
-    renderAll();
+    applySearchChange("");
     searchEl.focus();
+  });
+
+  // Semantic AI hybrid toggle
+  document.getElementById("semantic-toggle").addEventListener("click", (e) => {
+    state.semanticEnabled = !state.semanticEnabled;
+    e.currentTarget.setAttribute("aria-pressed", String(state.semanticEnabled));
+    if (state.semanticEnabled) {
+      loadEmbeddingsIndex();
+      showToast("Hybrid semantic search enabled (bge-small-en-v1.5)");
+      if (state.query.trim()) refreshSemanticScores();
+    } else {
+      state.semanticScores = null;
+      e.currentTarget.textContent = "✦ Semantic AI";
+      renderAll();
+    }
   });
 
   // Facet dropdowns & toggles
@@ -613,6 +686,13 @@ function wireEvents() {
     if (expandBtn) {
       const id = expandBtn.dataset.expand;
       state.expanded.has(id) ? state.expanded.delete(id) : state.expanded.add(id);
+      renderFeed();
+      return;
+    }
+    const simBtn = e.target.closest("[data-similar]");
+    if (simBtn) {
+      const id = simBtn.dataset.similar;
+      state.similarExpanded.has(id) ? state.similarExpanded.delete(id) : state.similarExpanded.add(id);
       renderFeed();
       return;
     }

@@ -7,6 +7,7 @@ docs/*
 # Data copies that pages-deploy stages into site/
 site/notices.json
 site/feed.xml
+site/embeddings.json
 
 # Secrets
 .env

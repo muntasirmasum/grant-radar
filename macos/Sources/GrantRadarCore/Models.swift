@@ -51,6 +51,16 @@ public struct FlexibleDouble: Codable, Equatable, Sendable {
     }
 }
 
+public struct SimilarNotice: Codable, Equatable, Sendable {
+    public let id: String
+    public let score: Double
+
+    public init(id: String, score: Double) {
+        self.id = id
+        self.score = score
+    }
+}
+
 public struct Notice: Codable, Identifiable, Equatable, Sendable {
     public var id: String { noticeId }
 
@@ -70,6 +80,7 @@ public struct Notice: Codable, Identifiable, Equatable, Sendable {
     public let clinicalTrials: String?
     public let purposeTLDR: String?
     public let synopsisTruncated: String?
+    public let similar: [SimilarNotice]?
     public let url: String
 
     enum CodingKeys: String, CodingKey {
@@ -89,6 +100,7 @@ public struct Notice: Codable, Identifiable, Equatable, Sendable {
         case clinicalTrials = "clinical_trials"
         case purposeTLDR = "purpose_tldr"
         case synopsisTruncated = "synopsis_truncated"
+        case similar
         case url
     }
 
@@ -109,6 +121,7 @@ public struct Notice: Codable, Identifiable, Equatable, Sendable {
         clinicalTrials: String? = nil,
         purposeTLDR: String? = nil,
         synopsisTruncated: String? = nil,
+        similar: [SimilarNotice]? = nil,
         url: String = "https://grants.nih.gov"
     ) {
         self.noticeId = noticeId
@@ -127,6 +140,7 @@ public struct Notice: Codable, Identifiable, Equatable, Sendable {
         self.clinicalTrials = clinicalTrials
         self.purposeTLDR = purposeTLDR
         self.synopsisTruncated = synopsisTruncated
+        self.similar = similar
         self.url = url
     }
 }

@@ -144,21 +144,10 @@ public enum RadarLogic {
             .map { $0 }
     }
 
-    public static func search(_ items: [Notice], query: String) -> [Notice] {
-        let q = query.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+    public static func search(_ items: [Notice], query: String, semanticScores: [String: Double]? = nil) -> [Notice] {
+        let q = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !q.isEmpty else { return items }
-        return items.filter { item in
-            let hay = [
-                item.noticeId,
-                item.title,
-                item.primaryIC,
-                item.purposeTLDR,
-                item.synopsisTruncated,
-                codesOf(item).joined(separator: " "),
-                (item.topics ?? []).map(formatTopic).joined(separator: " "),
-            ].compactMap { $0 }.joined(separator: " ").lowercased()
-            return hay.contains(q)
-        }
+        return SearchEngine.search(items, query: q, semanticScores: semanticScores).map(\.notice)
     }
 
     public static func cleanSynopsis(_ item: Notice) -> String? {

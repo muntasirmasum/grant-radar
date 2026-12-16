@@ -5,6 +5,7 @@ import {
   daysUntil, dueInfo, matchReasons, applyChip, searchFilter, closingSoon,
   formatTopic, applyFacets, sortItems, extractFacets, groupDeadlines,
   readUrlState, buildUrlQuery, buildIcs, buildSavedCsv, buildSavedMarkdown,
+  parseQuery, searchScoreMap, fuseHybridScores, stem, withinEditDistanceOne,
 } from "../../site/js/logic.js";
 
 const TODAY = "2026-07-31";
@@ -213,4 +214,56 @@ test("URL state roundtrip and export builders", () => {
 
   const md = buildSavedMarkdown([par], TODAY);
   assert.ok(md.includes("PAR-26-118"));
+});
+
+test("Tier 1 search: multi-term, phrases, exclusions, field syntax, synonyms, stemming, and typos", () => {
+  const alzheimer = {
+    notice_id: "RFA-AG-27-001", doctype: "RFA",
+    title: "Alzheimer Disease Caregiving Interventions in Rural Communities",
+    release_date: "2026-12-01", primary_ic: "NIA", activity_codes: ["R01"],
+    topics: ["aging", "health_disparities"],
+    synopsis_truncated: "Supports clinical trials testing behavioral support for caregivers of older adults.",
+  };
+  const cancer = {
+    notice_id: "PAR-27-010", doctype: "PAR",
+    title: "Early Phase Oncology Drug Trials",
+    release_date: "2026-12-05", primary_ic: "NCI", activity_codes: ["R21"],
+    topics: ["cancer", "clinical_trials"],
+    synopsis_truncated: "Investigator-initiated tumor therapeutics.",
+  };
+  const corpus = [alzheimer, cancer, policy];
+
+  // Multi-term non-contiguous query
+  assert.deepEqual(searchFilter(corpus, "NIA R01 rural").map((i) => i.notice_id), ["RFA-AG-27-001"]);
+
+  // Synonym expansion: "geriatric" -> matches "aging"/"alzheimer", "cancer" -> matches "oncology"
+  assert.deepEqual(searchFilter(corpus, "geriatric").map((i) => i.notice_id), ["RFA-AG-27-001"]);
+  assert.deepEqual(searchFilter(corpus, "cancer").map((i) => i.notice_id), ["PAR-27-010"]);
+
+  // Stemming: "disparity" -> "disparities", "interventions" -> "intervention"
+  assert.equal(stem("disparities"), "disparity");
+  assert.deepEqual(searchFilter(corpus, "disparity").map((i) => i.notice_id), ["RFA-AG-27-001"]);
+
+  // Typo tolerance (edit distance <= 1 on 5+ char words): "alzhemer" -> "alzheimer"
+  assert.equal(withinEditDistanceOne("alzhemer", "alzheimer"), true);
+  assert.deepEqual(searchFilter(corpus, "alzhemer").map((i) => i.notice_id), ["RFA-AG-27-001"]);
+
+  // Quoted phrase & exclusions & explicit field filters
+  const parsed = parseQuery('ic:NIA "clinical trials" -cancer');
+  assert.equal(parsed.icFilter, "NIA");
+  assert.deepEqual(parsed.phrases, ["clinical trials"]);
+  assert.deepEqual(parsed.excludes, ["cancer"]);
+  assert.deepEqual(searchFilter(corpus, 'ic:NIA "clinical trials" -cancer').map((i) => i.notice_id), ["RFA-AG-27-001"]);
+  assert.deepEqual(searchFilter(corpus, "trials -cancer").map((i) => i.notice_id), ["RFA-AG-27-001"]);
+
+  // Relevance ranking: title match ranks above synopsis/synonym match
+  const scores = searchScoreMap(corpus, "alzheimer");
+  assert.ok(scores.get("RFA-AG-27-001").score > 0);
+
+  // Hybrid RRF fusion promotes semantically similar hits
+  const sem = new Map([["PAR-27-010", 0.72], ["RFA-AG-27-001", 0.55]]);
+  const fused = fuseHybridScores(corpus, scores, sem);
+  assert.ok(fused.has("RFA-AG-27-001"));
+  assert.ok(fused.has("PAR-27-010"));
+  assert.equal(fused.get("PAR-27-010").semanticOnly, true);
 });

@@ -53,9 +53,11 @@
             <div class="search-wrap">
               <span class="search-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
               <input class="search-input" id="search" type="search"
-                placeholder="Search title, notice ID, institute, mechanism, or topic…" autocomplete="off">
+                placeholder='Search grants (e.g. NIA R01 aging, "clinical trial", -cancer)…' autocomplete="off">
               <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>×</button>
             </div>
+            <button class="chip chip--toggle semantic-btn" id="semantic-toggle" type="button"
+              aria-pressed="false" title="Enable hybrid BM25 + neural (bge-small-en-v1.5) semantic search">✦ Semantic AI</button>
           </div>
 
           <div class="chips" id="chips" role="tablist" aria-label="Notice categories"></div>
@@ -69,6 +71,7 @@
             </select>
             <select class="select" id="sort-by" aria-label="Sort notices">
               <option value="newest">Sort: Newest</option>
+              <option value="relevance">Sort: Relevance</option>
               <option value="deadline">Sort: Soonest deadline</option>
               <option value="match">Sort: Best profile match</option>
               <option value="ceiling">Sort: Highest ceiling</option>

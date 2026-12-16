@@ -151,27 +151,49 @@ struct MenuBarView: View {
     private var controlsBar: some View {
         VStack(spacing: 8) {
             HStack(spacing: 6) {
-                Image(systemName: "magnifyingglass")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                TextField("Filter title, ID, institute, or code…", text: $query)
-                    .textFieldStyle(.plain)
-                    .font(.system(size: 12.5))
-                if !query.isEmpty {
-                    Button {
-                        query = ""
-                    } label: {
-                        Image(systemName: "xmark.circle.fill")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
+                HStack(spacing: 6) {
+                    Image(systemName: "magnifyingglass")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                    TextField("Search (e.g. NIA R01 aging, -cancer)…", text: $query)
+                        .textFieldStyle(.plain)
+                        .font(.system(size: 12.5))
+                        .onChange(of: query) { newVal in
+                            store.updateSemanticSearch(query: newVal)
+                        }
+                    if !query.isEmpty {
+                        Button {
+                            query = ""
+                            store.semanticScores = nil
+                        } label: {
+                            Image(systemName: "xmark.circle.fill")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
+                        .buttonStyle(.plain)
                     }
-                    .buttonStyle(.plain)
                 }
+                .padding(.horizontal, 9)
+                .padding(.vertical, 6)
+                .background(Color.secondary.opacity(0.1))
+                .clipShape(RoundedRectangle(cornerRadius: 8))
+
+                Button {
+                    store.semanticEnabled.toggle()
+                    store.updateSemanticSearch(query: query)
+                    store.showToast(store.semanticEnabled ? "Hybrid semantic search ON" : "Lexical BM25 search")
+                } label: {
+                    Image(systemName: "sparkles")
+                        .font(.system(size: 11.5, weight: .semibold))
+                        .padding(.horizontal, 8)
+                        .padding(.vertical, 6)
+                        .background(store.semanticEnabled ? RadarPalette.accentSolid : Color.secondary.opacity(0.1))
+                        .foregroundStyle(store.semanticEnabled ? Color.white : Color.secondary)
+                        .clipShape(RoundedRectangle(cornerRadius: 8))
+                }
+                .buttonStyle(.plain)
+                .help("Toggle on-device hybrid semantic search (BM25 + Apple NLEmbedding)")
             }
-            .padding(.horizontal, 9)
-            .padding(.vertical, 6)
-            .background(Color.secondary.opacity(0.1))
-            .clipShape(RoundedRectangle(cornerRadius: 8))
 
             HStack(spacing: 6) {
                 tabButton(.forYou, count: store.forYouNotices.count)
@@ -239,15 +261,18 @@ struct MenuBarView: View {
         } else {
             switch selectedTab {
             case .forYou:
-                let filtered = RadarLogic.search(store.forYouNotices, query: query)
+                let sem = store.semanticEnabled ? store.semanticScores : nil
+                let filtered = RadarLogic.search(store.forYouNotices, query: query, semanticScores: sem)
                 noticeScroll(filtered, emptyText: "No notices match your profile. Click the sliders icon to broaden your institutes, codes, or keywords.")
             case .closingSoon:
                 let pairs = store.closingSoon(onlyForYou: closingOnlyForYou)
-                let matchingIds = Set(RadarLogic.search(pairs.map(\.notice), query: query).map(\.noticeId))
+                let sem = store.semanticEnabled ? store.semanticScores : nil
+                let matchingIds = Set(RadarLogic.search(pairs.map(\.notice), query: query, semanticScores: sem).map(\.noticeId))
                 let filtered = pairs.filter { matchingIds.contains($0.notice.noticeId) }
                 closingScroll(filtered)
             case .saved:
-                let filtered = RadarLogic.search(store.savedNotices, query: query)
+                let sem = store.semanticEnabled ? store.semanticScores : nil
+                let filtered = RadarLogic.search(store.savedNotices, query: query, semanticScores: sem)
                 noticeScroll(filtered, emptyText: "No saved grants yet. Click the heart on any notice to build a shortlist.")
             }
         }
@@ -335,6 +360,7 @@ private struct NoticeRowView: View {
     @EnvironmentObject var store: RadarStore
     let notice: Notice
     let dueOverride: DueInfo?
+    @State private var showSimilar = false
 
     var body: some View {
         let isOpp = RadarLogic.isOpportunity(notice)
@@ -343,6 +369,10 @@ private struct NoticeRowView: View {
         let codes = RadarLogic.codesOf(notice)
         let synopsis = RadarLogic.cleanSynopsis(notice)
         let ceiling = RadarLogic.formatMoney(notice.awardCeiling?.value)
+        let similarItems: [(Notice, Double)] = (notice.similar ?? []).compactMap { sim in
+            guard let target = store.byId[sim.id] else { return nil }
+            return (target, sim.score)
+        }
 
         VStack(alignment: .leading, spacing: 5) {
             HStack(spacing: 6) {
@@ -416,6 +446,21 @@ private struct NoticeRowView: View {
 
                 Spacer()
 
+                if !similarItems.isEmpty {
+                    Button {
+                        showSimilar.toggle()
+                    } label: {
+                        HStack(spacing: 2) {
+                            Image(systemName: "sparkles")
+                            Text("\(similarItems.count)")
+                        }
+                        .font(.system(size: 10, weight: .semibold))
+                        .foregroundStyle(showSimilar ? RadarPalette.accent : .secondary)
+                    }
+                    .buttonStyle(.plain)
+                    .help("Show semantically similar grants")
+                }
+
                 Button {
                     store.copyNoticeId(notice.noticeId)
                 } label: {
@@ -437,6 +482,44 @@ private struct NoticeRowView: View {
                 .help(isSaved ? "Remove from saved" : "Save grant")
             }
             .padding(.top, 2)
+
+            if showSimilar && !similarItems.isEmpty {
+                VStack(alignment: .leading, spacing: 5) {
+                    Text("SIMILAR OPPORTUNITIES")
+                        .font(.system(size: 9, weight: .bold))
+                        .foregroundStyle(.secondary)
+                    ForEach(similarItems.prefix(3), id: \.0.id) { other, score in
+                        Button {
+                            store.openURL(other.url)
+                        } label: {
+                            HStack(alignment: .top, spacing: 6) {
+                                Text("\(Int(round(score * 100)))%")
+                                    .font(.system(size: 9.5, weight: .bold))
+                                    .padding(.horizontal, 5)
+                                    .padding(.vertical, 1)
+                                    .background(RadarPalette.accent.opacity(0.14))
+                                    .foregroundStyle(RadarPalette.accent)
+                                    .clipShape(RoundedRectangle(cornerRadius: 4))
+                                VStack(alignment: .leading, spacing: 1) {
+                                    Text(other.title)
+                                        .font(.system(size: 11, weight: .medium))
+                                        .foregroundStyle(.primary)
+                                        .lineLimit(1)
+                                    Text("\(other.noticeId) · \(RadarLogic.icOf(other))")
+                                        .font(.system(size: 9.5))
+                                        .foregroundStyle(.secondary)
+                                }
+                            }
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+                .padding(8)
+                .background(Color.secondary.opacity(0.08))
+                .clipShape(RoundedRectangle(cornerRadius: 8))
+                .padding(.top, 4)
+            }
         }
         .padding(.horizontal, 14)
         .padding(.vertical, 10)
