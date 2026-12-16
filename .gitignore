@@ -21,6 +21,8 @@ __pycache__/
 # macOS companion build artifacts
 macos/.build/
 macos/GrantRadar.app/
+macos/.dmg-staging/
+macos/*.dmg
 macos/AppIcon.icns
 macos/AppIcon.iconset/
 macos/.make_icon
