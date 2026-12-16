@@ -3,6 +3,7 @@ import SwiftUI
 
 struct ProfileEditorView: View {
     @EnvironmentObject var store: RadarStore
+    @Environment(\.dismiss) private var dismiss
     var onDone: (() -> Void)? = nil
 
     @State private var icsText = ""
@@ -10,6 +11,7 @@ struct ProfileEditorView: View {
     @State private var keywordsText = ""
     @State private var minMatches = 2
     @State private var feedURL = ""
+    @State private var feedbackText: String?
 
     private var draftProfile: UserProfile {
         UserProfile(
@@ -111,13 +113,20 @@ struct ProfileEditorView: View {
             Divider()
 
             HStack(spacing: 8) {
-                Text("Matches \(liveMatchCount) notices")
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(RadarPalette.accent)
+                if let feedbackText {
+                    Label(feedbackText, systemImage: "checkmark.circle.fill")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(.green)
+                } else {
+                    Text("Matches \(liveMatchCount) notices")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(RadarPalette.accent)
+                }
                 Spacer()
                 Button("Reset") {
                     store.resetProfile()
                     syncFromStore()
+                    showLocalFeedback("Reset to default")
                 }
                 .buttonStyle(.bordered)
                 .controlSize(.small)
@@ -129,10 +138,18 @@ struct ProfileEditorView: View {
                         store.feedURL = trimmedFeed
                         Task { await store.refresh() }
                     }
-                    onDone?()
+                    if let onDone {
+                        onDone()
+                    } else {
+                        feedbackText = "Saved"
+                        Task {
+                            try? await Task.sleep(nanoseconds: 450_000_000)
+                            dismiss()
+                        }
+                    }
                 }
                 .buttonStyle(.borderedProminent)
-                .tint(RadarPalette.accent)
+                .tint(RadarPalette.accentSolid)
                 .controlSize(.small)
             }
             .padding(12)
@@ -205,5 +222,15 @@ struct ProfileEditorView: View {
         keywordsText = store.profile.keywords.joined(separator: ", ")
         minMatches = store.profile.minMatches
         feedURL = store.feedURL
+    }
+
+    private func showLocalFeedback(_ message: String) {
+        feedbackText = message
+        Task {
+            try? await Task.sleep(nanoseconds: 1_500_000_000)
+            if feedbackText == message {
+                feedbackText = nil
+            }
+        }
     }
 }

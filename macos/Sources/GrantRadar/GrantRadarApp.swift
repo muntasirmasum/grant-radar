@@ -11,7 +11,7 @@ struct GrantRadarApp: App {
         Settings {
             ProfileEditorView()
                 .environmentObject(store)
-                .frame(width: 460, height: 500)
+                .frame(width: 480, height: 520)
         }
     }
 }
