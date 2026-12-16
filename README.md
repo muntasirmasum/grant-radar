@@ -48,6 +48,24 @@ missing a `purpose_tldr` (profile matches and nearest deadlines first), writes
 the LLM-owned fields, and rebuilds the site payload with
 `python -m pipeline.refresh --emit-only`.
 
+## macOS Menu Bar Companion
+
+A lightweight, dependency-free SwiftUI menu bar app lives in `macos/`. It reads
+the hosted `notices.json` directly, runs your profile matching locally, shows
+**For You**, **Closing Soon**, and **Saved** tabs, and sends macOS notifications
+when new profile-matched opportunities arrive.
+
+```sh
+cd macos
+bash build.sh
+open GrantRadar.app
+# Optional: install to Applications
+cp -r GrantRadar.app /Applications/
+```
+
+Requires macOS 13+ and Xcode Command Line Tools (`xcode-select --install`).
+Run `swift test --package-path macos` to execute the Swift logic tests.
+
 ## License
 
 MIT.

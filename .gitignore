@@ -16,3 +16,10 @@ site/feed.xml
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# macOS companion build artifacts
+macos/.build/
+macos/GrantRadar.app/
+macos/AppIcon.icns
+macos/AppIcon.iconset/
+macos/.make_icon
