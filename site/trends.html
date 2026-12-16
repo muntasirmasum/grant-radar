@@ -30,18 +30,49 @@
   </nav>
 
   <main class="wrap">
-    <div class="eyebrow">Structure of the stream</div>
-    <h1 class="h1">Trends</h1>
-    <p class="lead">Computed from structured fields only; no LLM involved.</p>
-    <div class="chart-card"><h3>Items per week (last 12 weeks)</h3><div id="chart-volume"></div></div>
-    <div class="chart-card"><h3>Most active institutes (last 90 days)</h3><div id="chart-ics"></div></div>
-    <div class="chart-card"><h3>Activity codes among open opportunities</h3><div id="chart-codes"></div></div>
+    <header class="page-head">
+      <div class="eyebrow">Structure of the stream</div>
+      <h1 class="h1">Trends</h1>
+      <p class="lead">Computed from structured fields only. Click any institute or activity code bar to filter the main feed.</p>
+    </header>
+
+    <div class="trends-grid">
+      <section class="chart-card chart-card--full">
+        <div class="chart-head">
+          <h3>Items per week (last 12 weeks)</h3>
+          <div class="chart-legend" id="weekly-legend">
+            <span><i class="legend-dot" style="background:var(--accent)"></i>Opportunities</span>
+            <span><i class="legend-dot" style="background:var(--gold)"></i>Policy notices</span>
+          </div>
+        </div>
+        <div id="chart-volume"></div>
+      </section>
+
+      <section class="chart-card chart-interactive">
+        <div class="chart-head">
+          <h3>Most active institutes (last 90 days)</h3>
+          <span class="chart-hint">Click a bar to filter</span>
+        </div>
+        <div id="chart-ics"></div>
+      </section>
+
+      <section class="chart-card chart-interactive">
+        <div class="chart-head">
+          <h3>Activity codes among open opportunities</h3>
+          <span class="chart-hint">Click a bar to filter</span>
+        </div>
+        <div id="chart-codes"></div>
+      </section>
+    </div>
   </main>
 
   <footer class="footer">
     <div class="foot-inner">
       <span><b>Grant Radar</b> · by <a href="https://muntasirmasum.com">Muntasir Masum</a></span>
-      <span>Data: NIH Guide &amp; Grants.gov · refreshed weekly · <a href="feed.xml">RSS</a></span>
+      <span>Data: <a href="https://grants.nih.gov/funding/searchguide/">NIH Guide</a> &amp;
+        <a href="https://www.grants.gov">Grants.gov</a> · refreshed weekly ·
+        <a href="feed.xml">RSS</a> ·
+        <a href="https://github.com/muntasirmasum/grant-radar">GitHub</a></span>
     </div>
   </footer>
 

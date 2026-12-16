@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import {
   DEFAULT_PROFILE, isOpportunity, isNosi, isCareer, weekMonday, weekLabel,
   daysUntil, dueInfo, matchReasons, applyChip, searchFilter, closingSoon,
+  formatTopic, applyFacets, sortItems, extractFacets, groupDeadlines,
+  readUrlState, buildUrlQuery, buildIcs, buildSavedCsv, buildSavedMarkdown,
 } from "../../site/js/logic.js";
 
 const TODAY = "2026-07-31";
@@ -130,4 +132,85 @@ test("word-boundary keyword matching prevents false positives", () => {
   assert.deepEqual(matchReasons(managingTitle, DEFAULT_PROFILE), []);
   assert.deepEqual(matchReasons(healthyAgingTitle, DEFAULT_PROFILE), ["NIA", "aging", "alcohol"]);
   assert.deepEqual(matchReasons(lifeCourseTitle, DEFAULT_PROFILE), ["NIA", "mortality", "life course"]);
+});
+
+test("formatTopic turns snake_case taxonomy slugs into readable labels", () => {
+  assert.equal(formatTopic("behavioral_intervention"), "Behavioral intervention");
+  assert.equal(formatTopic("data_science_ai"), "Data science & AI");
+  assert.equal(formatTopic("clinical_trials"), "Clinical trials");
+  assert.equal(formatTopic("custom_new_topic"), "Custom new topic");
+});
+
+test("matchReasons respects minMatches=1 broad mode", () => {
+  const singleIcProfile = { ics: ["NIA"], codes: [], keywords: [], minMatches: 1 };
+  assert.deepEqual(matchReasons(par, singleIcProfile), ["NIA"]);
+  const focusedProfile = { ics: ["NIA"], codes: [], keywords: [], minMatches: 2 };
+  assert.deepEqual(matchReasons(par, focusedProfile), []);
+});
+
+test("applyFacets and sortItems filter and rank accurately", () => {
+  const r01 = {
+    notice_id: "RFA-CA-26-001", doctype: "RFA", title: "Cancer AI Trial",
+    release_date: "2026-07-10", expiration_date: "2026-08-20",
+    due_dates: [], activity_codes: ["R01"], primary_ic: "NCI",
+    topics: ["cancer", "data_science_ai"], award_ceiling: "500000",
+  };
+  const items = [nosi, par, policy, r01];
+  assert.deepEqual(applyFacets(items, { ic: "NCI" }).map((i) => i.notice_id), ["RFA-CA-26-001"]);
+  assert.deepEqual(applyFacets(items, { code: "K01" }).map((i) => i.notice_id), ["PAR-26-118"]);
+  assert.deepEqual(applyFacets(items, { topic: "data_science_ai" }).map((i) => i.notice_id), ["RFA-CA-26-001"]);
+  assert.deepEqual(applyFacets(items, { openOnly: true, todayIso: TODAY }).map((i) => i.notice_id),
+    ["NOT-AA-26-012", "PAR-26-118", "RFA-CA-26-001"]);
+
+  // Deadline sort: r01 (Aug 20) -> par (Oct 12) -> nosi (Nov 17) -> policy (no deadline)
+  assert.deepEqual(sortItems(items, "deadline", DEFAULT_PROFILE, TODAY).map((i) => i.notice_id),
+    ["RFA-CA-26-001", "PAR-26-118", "NOT-AA-26-012", "NOT-OD-26-104"]);
+
+  // Match sort: par (3 matches) -> nosi (2 matches) -> others
+  const byMatch = sortItems(items, "match", DEFAULT_PROFILE, TODAY).map((i) => i.notice_id);
+  assert.equal(byMatch[0], "PAR-26-118");
+  assert.equal(byMatch[1], "NOT-AA-26-012");
+
+  // Ceiling sort: r01 ($500k) first
+  assert.equal(sortItems(items, "ceiling", DEFAULT_PROFILE, TODAY)[0].notice_id, "RFA-CA-26-001");
+
+  const facets = extractFacets(items);
+  assert.ok(facets.ics.some((f) => f.value === "NIA" && f.count === 1));
+  assert.ok(facets.codes.some((f) => f.value === "K01" && f.count === 1));
+});
+
+test("groupDeadlines groups calendar entries by month and exact due date", () => {
+  const par2 = { ...par, notice_id: "PAR-26-119", title: "Another Oct 12 Grant" };
+  const months = groupDeadlines([nosi, par, par2, policy], { scope: "all", todayIso: TODAY });
+  assert.equal(months.length, 2);
+  assert.equal(months[0].label, "October 2026");
+  assert.equal(months[0].dates.length, 1);
+  assert.equal(months[0].dates[0].date, "2026-10-12");
+  assert.equal(months[0].dates[0].entries.length, 2);
+
+  const savedOnly = groupDeadlines([nosi, par, par2, policy], {
+    scope: "saved", savedSet: new Set(["PAR-26-118"]), todayIso: TODAY,
+  });
+  assert.equal(savedOnly.length, 1);
+  assert.equal(savedOnly[0].count, 1);
+});
+
+test("URL state roundtrip and export builders", () => {
+  const st = { chip: "career", query: "aging", ic: "NIA", code: "K01", topic: "aging", sort: "deadline", openOnly: true };
+  const qs = buildUrlQuery(st);
+  assert.deepEqual(readUrlState(qs), st);
+  assert.equal(buildUrlQuery({ chip: "all", query: "", ic: "", code: "", topic: "", sort: "newest", openOnly: false }), "");
+
+  const ics = buildIcs([par, policy], TODAY);
+  assert.ok(ics.includes("BEGIN:VCALENDAR"));
+  assert.ok(ics.includes("DTSTART;VALUE=DATE:20261012"));
+  assert.ok(ics.includes("PAR-26-118"));
+  assert.ok(!ics.includes("NOT-OD-26-104"));
+
+  const csv = buildSavedCsv([par], TODAY);
+  assert.ok(csv.startsWith("notice_id,doctype,institute"));
+  assert.ok(csv.includes("PAR-26-118"));
+
+  const md = buildSavedMarkdown([par], TODAY);
+  assert.ok(md.includes("PAR-26-118"));
 });

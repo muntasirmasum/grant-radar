@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Grant Radar — this week in NIH funding</title>
+  <title>Grant Radar — NIH funding dashboard</title>
   <meta name="description" content="NIH funding notices and opportunities, structured and summarized weekly.">
   <script>(function(){var t=localStorage.getItem("grant-radar.theme");
   if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))
@@ -25,7 +25,6 @@
         <a href="about.html">About</a>
       </div>
       <div class="nav-tools">
-        <input class="search" id="search" placeholder="Search notices…" autocomplete="off">
         <button class="iconbtn" id="theme-toggle" aria-label="Toggle dark mode">☾</button>
         <a class="home-link" href="https://muntasirmasum.com">muntasirmasum.com ↗</a>
       </div>
@@ -33,22 +32,107 @@
   </nav>
 
   <main class="wrap">
-    <div class="eyebrow" id="page-eyebrow">NIH Guide</div>
-    <h1 class="h1">This week in NIH funding</h1>
-    <p class="lead" id="page-lead">Loading…</p>
+    <header class="page-head">
+      <div class="eyebrow" id="page-eyebrow">NIH Guide</div>
+      <h1 class="h1" id="page-title">NIH funding radar</h1>
+      <p class="lead" id="page-lead">Loading…</p>
+    </header>
 
-    <section class="soon" id="soon" hidden>
-      <div class="soon-label"><span>⏳ Closing soon · matches your profile</span>
-        <a href="calendar.html">Full calendar →</a></div>
-      <div id="soon-rows"></div>
-    </section>
+    <div class="mobile-side-bar" id="mobile-side-bar">
+      <span class="mobile-side-summary" id="mobile-side-summary">Closing soon &amp; profile</span>
+      <div class="mobile-side-actions">
+        <button class="btn btn--sm btn--ghost" id="mobile-side-toggle" type="button" aria-expanded="false">Show</button>
+        <button class="btn btn--sm" data-open-profile type="button">Profile</button>
+      </div>
+    </div>
 
-    <div class="chips" id="chips"></div>
-    <div id="profile-editor-slot"></div>
+    <div class="dashboard-grid">
+      <div class="main-col">
+        <section class="toolbar" aria-label="Filter and sort notices">
+          <div class="search-row">
+            <div class="search-wrap">
+              <span class="search-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+              <input class="search-input" id="search" type="search"
+                placeholder="Search title, notice ID, institute, mechanism, or topic…" autocomplete="off">
+              <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>×</button>
+            </div>
+          </div>
 
-    <div id="feed"></div>
-    <p class="load-note" id="load-note" hidden>…scroll for earlier weeks…</p>
+          <div class="chips" id="chips" role="tablist" aria-label="Notice categories"></div>
+
+          <div class="controls-row">
+            <select class="select" id="filter-ic" aria-label="Filter by institute">
+              <option value="">All institutes</option>
+            </select>
+            <select class="select" id="filter-code" aria-label="Filter by activity code">
+              <option value="">All activity codes</option>
+            </select>
+            <select class="select" id="sort-by" aria-label="Sort notices">
+              <option value="newest">Sort: Newest</option>
+              <option value="deadline">Sort: Soonest deadline</option>
+              <option value="match">Sort: Best profile match</option>
+              <option value="ceiling">Sort: Highest ceiling</option>
+            </select>
+            <button class="chip chip--toggle" id="filter-open" type="button" aria-pressed="false">Open deadlines only</button>
+            <span class="result-summary" id="result-summary"></span>
+          </div>
+
+          <div class="active-filters" id="active-filters" hidden></div>
+        </section>
+
+        <div class="saved-bar" id="saved-bar" hidden>
+          <span class="saved-bar-title" id="saved-bar-title">Saved notices</span>
+          <div class="saved-bar-actions">
+            <button class="btn btn--sm btn--ghost" id="export-ics" type="button">Export .ics</button>
+            <button class="btn btn--sm btn--ghost" id="export-csv" type="button">Export CSV</button>
+            <button class="btn btn--sm btn--ghost" id="copy-md" type="button">Copy Markdown</button>
+            <button class="btn btn--sm btn--ghost" id="clear-saved" type="button">Clear saved</button>
+          </div>
+        </div>
+
+        <div id="feed"></div>
+        <div class="load-more-wrap" id="load-more-wrap" hidden>
+          <button class="btn btn--ghost" id="load-more-btn" type="button">Load earlier weeks</button>
+        </div>
+      </div>
+
+      <aside class="side-col side-col--collapsed" id="side-col" aria-label="Deadlines and profile">
+        <section class="side-card side-card--tint side-collapsible" id="soon">
+          <div class="side-head">
+            <span class="side-title">Closing soon <span class="badge-soft">For you</span></span>
+            <a class="side-link" href="calendar.html">Full calendar →</a>
+          </div>
+          <div id="soon-rows"></div>
+        </section>
+
+        <section class="side-card side-collapsible" id="profile-card">
+          <div class="side-head">
+            <span class="side-title">Your profile <span class="badge-soft badge-sample" id="sample-badge" hidden>Sample</span></span>
+            <button class="act-btn" data-open-profile type="button">Edit</button>
+          </div>
+          <div id="profile-summary"></div>
+        </section>
+      </aside>
+    </div>
   </main>
+
+  <div class="drawer-backdrop" id="profile-drawer" hidden>
+    <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-head">
+        <h2 id="drawer-title">Customize your profile</h2>
+        <button class="iconbtn" id="drawer-close" type="button" aria-label="Close profile drawer">×</button>
+      </div>
+      <div class="drawer-body" id="drawer-body"></div>
+      <div class="drawer-foot">
+        <span class="drawer-preview" id="drawer-preview">Matches 0 notices</span>
+        <div class="drawer-foot-btns">
+          <button class="btn btn--sm btn--ghost" id="pf-reset" type="button">Reset</button>
+          <button class="btn btn--sm btn--ghost" id="pf-cancel" type="button">Cancel</button>
+          <button class="btn btn--sm" id="pf-save" type="button">Save profile</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div class="foot-inner">

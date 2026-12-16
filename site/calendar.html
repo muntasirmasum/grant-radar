@@ -30,20 +30,45 @@
   </nav>
 
   <main class="wrap">
-    <div class="eyebrow">Upcoming due dates</div>
-    <h1 class="h1">Deadline calendar</h1>
-    <p class="lead">Every still-open opportunity with a future receipt or expiration date, whenever it was first announced.</p>
-    <div class="chips" id="cal-chips">
-      <button class="chip chip--on" data-scope="all">All deadlines</button>
-      <button class="chip" data-scope="foryou">For you</button>
-    </div>
+    <header class="page-head">
+      <div class="eyebrow">Upcoming due dates</div>
+      <h1 class="h1">Deadline calendar</h1>
+      <p class="lead">Every still-open opportunity with a future receipt or expiration date, grouped by due date.</p>
+    </header>
+
+    <section class="cal-toolbar" aria-label="Filter deadlines">
+      <div class="search-row">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+          <input class="search-input" id="cal-search" type="search"
+            placeholder="Search deadlines by title, notice ID, institute, or mechanism…" autocomplete="off">
+          <button class="search-clear" id="cal-search-clear" type="button" aria-label="Clear search" hidden>×</button>
+        </div>
+      </div>
+      <div class="cal-toolbar-row">
+        <div class="chips" id="cal-chips" style="margin-top:0;">
+          <button class="chip chip--on" type="button" data-scope="all">All deadlines</button>
+          <button class="chip" type="button" data-scope="foryou">For you</button>
+          <button class="chip" type="button" data-scope="saved">♡ Saved</button>
+        </div>
+        <select class="select" id="cal-ic" aria-label="Filter by institute">
+          <option value="">All institutes</option>
+        </select>
+        <button class="btn btn--sm btn--ghost" id="cal-export-ics" type="button">Export .ics</button>
+        <span class="result-summary" id="cal-summary"></span>
+      </div>
+    </section>
+
     <div id="calendar"></div>
   </main>
 
   <footer class="footer">
     <div class="foot-inner">
       <span><b>Grant Radar</b> · by <a href="https://muntasirmasum.com">Muntasir Masum</a></span>
-      <span>Data: NIH Guide &amp; Grants.gov · refreshed weekly · <a href="feed.xml">RSS</a></span>
+      <span>Data: <a href="https://grants.nih.gov/funding/searchguide/">NIH Guide</a> &amp;
+        <a href="https://www.grants.gov">Grants.gov</a> · refreshed weekly ·
+        <a href="feed.xml">RSS</a> ·
+        <a href="https://github.com/muntasirmasum/grant-radar">GitHub</a></span>
     </div>
   </footer>
 
